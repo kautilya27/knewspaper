@@ -767,27 +767,34 @@
       "slug": "gst-sharing-centre-states",
       "title": "How GST money is shared between the Centre and the states: CGST, SGST, IGST and the 41% rule",
       "source": "civics #16",
-      "cover": false
+      "cover": true
     },
     {
       "date": "2026-11-29",
       "slug": "good-cibil-score",
       "title": "What Is a Good CIBIL Score? Free Ways to Check It and the RBI Rules That Changed",
       "source": "niche #42",
-      "cover": false
+      "cover": true
     },
     {
       "date": "2026-11-29",
       "slug": "home-loan-tax-benefits",
       "title": "Home Loan Tax Benefits in 2026: Interest, Principal and Pre-EMI Under Old and New Regimes",
       "source": "niche #43",
-      "cover": false
+      "cover": true
     },
     {
       "date": "2026-11-29",
       "slug": "area-of-a-square",
       "title": "Area of a Square: Formulas, Why It Is Side², Sq Ft to Gaj and Worked Examples",
       "source": "plan #82",
+      "cover": true
+    },
+    {
+      "date": "2026-11-29",
+      "slug": "delimitation-bill-southern-states",
+      "title": "Delimitation (Second) Bill 2026: What It Means for the South's Share of Lok Sabha Seats",
+      "source": "owner request (chat, 29 Nov)",
       "cover": false
     }
   ],
@@ -950,10 +957,7 @@
     }
   ],
   "pendingImages": [
-    "gst-sharing-centre-states",
-    "good-cibil-score",
-    "home-loan-tax-benefits",
-    "area-of-a-square"
+    "delimitation-bill-southern-states"
   ],
   "preparedImages": {
     "how to stop procrastinating": {

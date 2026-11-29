@@ -1177,3 +1177,19 @@ Image prompts:
 - What Is a Good CIBIL Score? Free Ways to Check It and the RBI Rules That Changed: create image for this article topic without any text
 - Home Loan Tax Benefits in 2026: Interest, Principal and Pre-EMI Under Old and New Regimes: create image for this article topic without any text
 - Area of a Square: Formulas, Why It Is Side², Sq Ft to Gaj and Worked Examples: create image for this article topic without any text
+
+### 2026-11-29 (after the morning run): covers from the owner, and a delimitation article on request
+**Covers.** The owner sent four images in chat. Converted to WebP (q80, original sizes), saved in `daily/images/`, imported into Wix Media from the repo's raw URL (commit 748869b), and set as covers:
+- area-of-a-square → c0f544_283753c2386049598ed93289ed387207~mv2.webp (1448×1086; grid of unit squares, tiles, a tiled room, a fenced field, tape measure; no text).
+- home-loan-tax-benefits → c0f544_13eb176b84cb47e0bb5215eb92c14321~mv2.webp (1536×1024; house, calculator, coins, keys, hourglass, a two-column checklist with scales; no text).
+- good-cibil-score → c0f544_85bc1e8b906d437ea142c5c35f49ff59~mv2.webp (1536×1024; score gauge on a laptop and phone, a card, gavel, calendar). Note: a gold emblem with a palm tree and tiger resembling the RBI's emblem sits on the building behind; the owner may want to swap it.
+- gst-sharing-centre-states → c0f544_a3d281eaa56645dbaf4e184d11e6c211~mv2.webp (1448×1086; Parliament with a vault, rupee coins flowing from a shop across a map of India into a bowl and on to state buildings; no text).
+
+**Delimitation.** The owner asked (in chat) for an article on the delimitation bill and "how it will decrease the voting power of south people". Research showed the Delimitation (Second) Bill, cleared by the Cabinet on 27 Nov and listed for 30 Nov, keeps each state's share (uniform 50% rise, shares frozen until 2051), so the south's share does not fall under it; the April 2026 approach (2011-census basis, defeated 298–230) would have cut it to about 20.5% per PRS. The owner chose a neutral explainer setting out the southern concerns (wider seat gap, the 2051 cliff, equal votes vs balance among states) with the government's position.
+- Published: [Delimitation (Second) Bill 2026: What It Means for the South's Share of Lok Sabha Seats](https://www.knewspaper.in/post/delimitation-bill-southern-states) (sociology-and-society). No party named. No cover.
+- Gate 1: FAIL (four vs five southern states; a Quint "quote" not in the source; Carnegie 2019 figures labelled as 2026 projections). Fixed. Gate 2: FAIL on one point I introduced while fixing (commission head "former" instead of "serving or former"). Fixed; the owner chose a third independent gate, which PASSED (its two clarity edits applied: the withdrawn April bills named; the third bill listed for 30 Nov).
+- Site rebuild: published true, 477 pages, mb 19.1, redirects 1 changed/1 ok.
+- Needs an update after 30 Nov: the bills' introduced text (rounding of odd seat counts, e.g. MP 43.5), any changes in Parliament, and the vote.
+
+Image prompt (symbolic, no real people):
+- Delimitation (Second) Bill 2026: What It Means for the South's Share of Lok Sabha Seats: create image for this article topic without any text
