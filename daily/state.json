@@ -44,7 +44,8 @@
     72,
     75,
     77,
-    80
+    80,
+    82
   ],
   "published": [
     {
@@ -760,6 +761,34 @@
       "title": "US Visa Interview Questions: Common Questions and How to Answer Them (B1/B2 and F-1)",
       "source": "owner #8",
       "cover": true
+    },
+    {
+      "date": "2026-11-29",
+      "slug": "gst-sharing-centre-states",
+      "title": "How GST money is shared between the Centre and the states: CGST, SGST, IGST and the 41% rule",
+      "source": "civics #16",
+      "cover": false
+    },
+    {
+      "date": "2026-11-29",
+      "slug": "good-cibil-score",
+      "title": "What Is a Good CIBIL Score? Free Ways to Check It and the RBI Rules That Changed",
+      "source": "niche #42",
+      "cover": false
+    },
+    {
+      "date": "2026-11-29",
+      "slug": "home-loan-tax-benefits",
+      "title": "Home Loan Tax Benefits in 2026: Interest, Principal and Pre-EMI Under Old and New Regimes",
+      "source": "niche #43",
+      "cover": false
+    },
+    {
+      "date": "2026-11-29",
+      "slug": "area-of-a-square",
+      "title": "Area of a Square: Formulas, Why It Is Side², Sq Ft to Gaj and Worked Examples",
+      "source": "plan #82",
+      "cover": false
     }
   ],
   "skippedPlan": [
@@ -902,9 +931,30 @@
     {
       "order": 79,
       "reason": "How to Write a Resume: duplicate of how-to-make-a-resume (judged 28 Nov without drafting)"
+    },
+    {
+      "order": 81,
+      "reason": "ADHD Symptoms Causes: near-duplicate of add-vs-adhd (judged 29 Nov without drafting)"
+    },
+    {
+      "order": 83,
+      "reason": "What is Time Management: no information gain; generic soft-skill topic dominated by MindTools-style pages, overlaps how-to-stop-procrastinating and goals/habits articles (judged 29 Nov without drafting)"
+    },
+    {
+      "order": 84,
+      "reason": "Resume Action Words: duplicate of resume-action-verbs (judged 29 Nov without drafting)"
+    },
+    {
+      "order": 85,
+      "reason": "Cancer symptoms draft failed the gate twice on 29 Nov (gate 1: NCI advice misquoted as 'symptoms last for a couple of weeks' instead of 'do not get better after a few weeks'; gate 2: FAQ added 'especially early on' to the NCI pain line). Every ICMR/Lok Sabha, IJMR, WHO-IARC, PIB HPV and NP-NCD figure verified by both gates; all fixes applied in daily/drafts/cancer-symptoms/; dropped per the gate rule, owner may ask for it to be re-gated."
     }
   ],
-  "pendingImages": [],
+  "pendingImages": [
+    "gst-sharing-centre-states",
+    "good-cibil-score",
+    "home-loan-tax-benefits",
+    "area-of-a-square"
+  ],
   "preparedImages": {
     "how to stop procrastinating": {
       "id": "c0f544_54c5cc8fb1e545f9a4c89f8d7a5da9f0~mv2.jpg",
@@ -924,7 +974,8 @@
     8,
     11,
     12,
-    13
+    13,
+    16
   ],
   "skippedCivics": [
     {
@@ -980,7 +1031,9 @@
     34,
     35,
     39,
-    40
+    40,
+    42,
+    43
   ],
   "skippedNiche": [
     {
@@ -1028,6 +1081,11 @@
       "date": "2026-11-28",
       "order": 5,
       "note": "GEO (owner #5) not drafted: knowthecompany.com could not be read (WebFetch permission not granted in the unattended run; no search results from the domain). Row left open (not in usedOwner/skippedOwner) per the row's 'skip and report' rule; took owner #8 instead."
+    },
+    {
+      "date": "2026-11-29",
+      "order": 5,
+      "note": "GEO (owner #5) not drafted again: knowthecompany.com could not be read (WebFetch permission prompt timed out in the unattended run). Row left open."
     }
   ]
 }
