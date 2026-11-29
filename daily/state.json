@@ -795,7 +795,7 @@
       "slug": "delimitation-bill-southern-states",
       "title": "Delimitation (Second) Bill 2026: What It Means for the South's Share of Lok Sabha Seats",
       "source": "owner request (chat, 29 Nov)",
-      "cover": false
+      "cover": true
     }
   ],
   "skippedPlan": [
@@ -956,9 +956,7 @@
       "reason": "Cancer symptoms draft failed the gate twice on 29 Nov (gate 1: NCI advice misquoted as 'symptoms last for a couple of weeks' instead of 'do not get better after a few weeks'; gate 2: FAQ added 'especially early on' to the NCI pain line). Every ICMR/Lok Sabha, IJMR, WHO-IARC, PIB HPV and NP-NCD figure verified by both gates; all fixes applied in daily/drafts/cancer-symptoms/; dropped per the gate rule, owner may ask for it to be re-gated."
     }
   ],
-  "pendingImages": [
-    "delimitation-bill-southern-states"
-  ],
+  "pendingImages": [],
   "preparedImages": {
     "how to stop procrastinating": {
       "id": "c0f544_54c5cc8fb1e545f9a4c89f8d7a5da9f0~mv2.jpg",

@@ -1193,3 +1193,4 @@ Image prompts:
 
 Image prompt (symbolic, no real people):
 - Delimitation (Second) Bill 2026: What It Means for the South's Share of Lok Sabha Seats: create image for this article topic without any text
+- Cover from the owner set later the same day: delimitation-bill-southern-states → c0f544_f22539eedc864ea5a485a3395c94ac27~mv2.webp (1536×1024; stylised India map with the south in blue, Parliament House, scales weighing seat blocks, gavel, a document with the national emblem; no text, no people). Flagged to the owner: the image uses the State Emblem (Lion Capital) twice, and the map outline is stylised. Pre-rendered page picks up the cover at the next rebuild (30 Nov morning run).
