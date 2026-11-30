@@ -1213,3 +1213,10 @@ Image prompts:
 - What Is a PIL and How Do You File One? Who Can File, Court Fee, Steps and Landmark Cases: create image for this article topic without any text
 - NIRF vs NAAC vs NBA: What College Rankings and Grades Mean and How to Use Them: create image for this article topic without any text
 - Area of a Rhombus: 3 Formulas, Why ½d₁d₂ Works, Missing Diagonal and Worked Examples: create image for this article topic without any text
+
+### 2026-11-30 (after the morning run): covers from the owner for today's articles
+The owner sent three images in chat. Converted to WebP (q80, original sizes), saved in `daily/images/`, imported into Wix Media from the repo's raw URL (commit 2896eaf), and set as covers:
+- area-of-a-rhombus → c0f544_134cb3b03db14f2f85ce2232568cc114~mv2.webp (1536×1024; a rhombus with perpendicular dashed diagonals on a notepad, three cards showing base × height, diagonals and an angle, calculator, compass, ruler; no text).
+- nirf-vs-naac-vs-nba → c0f544_18778bdf414d4dcca2ce8e95acf02848~mv2.webp (1536×1024; three clipboards with a ranking chart, a rosette and a gear with a graduation cap in front of a campus building, books, cap, checklist with a magnifier; no text).
+- what-is-pil → c0f544_30bfd66b55a041e9926b62e92cf42b00~mv2.webp (1672×941; a citizen handing a petition to a judge outside the Supreme Court building, a diverse group watching, scales, gavel, law book; no text). Note: the article's civics rule asks for no real people; the figures here are illustrated and not identifiable, and no officeholder is shown.
+All three set to cover true in `state.published` and removed from `pendingImages` (now empty). The pre-render rebuild is left to the 1 Dec morning run, so the pre-rendered pages show these covers from then.
