@@ -1229,3 +1229,4 @@ The owner pasted a guest article (Kartik, Desi Cricket Adda) and asked to publis
 
 Image prompt:
 - IPL Records Explained: Biggest Sixes, Fastest Centuries and More: create image for this article topic without any text
+- Cover from the owner set later the same day: ipl-records-explained → c0f544_fe12af60e00f4d308a13f128b3d91b72~mv2.webp (1536×1024; gold trophy with blue ribbons, bat, helmet, gloves and ball on the outfield, a batter silhouette on the stadium screen; no text). Note: the trophy closely resembles the real IPL trophy. Pre-rendered page picks it up at the next rebuild (1 Dec morning run).
