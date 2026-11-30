@@ -45,7 +45,8 @@
     75,
     77,
     80,
-    82
+    82,
+    87
   ],
   "published": [
     {
@@ -796,6 +797,27 @@
       "title": "Delimitation (Second) Bill 2026: What It Means for the South's Share of Lok Sabha Seats",
       "source": "owner request (chat, 29 Nov)",
       "cover": true
+    },
+    {
+      "date": "2026-11-30",
+      "slug": "what-is-pil",
+      "title": "What Is a PIL and How Do You File One? Who Can File, Court Fee, Steps and Landmark Cases",
+      "source": "civics #17",
+      "cover": false
+    },
+    {
+      "date": "2026-11-30",
+      "slug": "nirf-vs-naac-vs-nba",
+      "title": "NIRF vs NAAC vs NBA: What College Rankings and Grades Mean and How to Use Them",
+      "source": "niche #44",
+      "cover": false
+    },
+    {
+      "date": "2026-11-30",
+      "slug": "area-of-a-rhombus",
+      "title": "Area of a Rhombus: 3 Formulas, Why ½d₁d₂ Works, Missing Diagonal and Worked Examples",
+      "source": "plan #87",
+      "cover": false
     }
   ],
   "skippedPlan": [
@@ -956,7 +978,11 @@
       "reason": "Cancer symptoms draft failed the gate twice on 29 Nov (gate 1: NCI advice misquoted as 'symptoms last for a couple of weeks' instead of 'do not get better after a few weeks'; gate 2: FAQ added 'especially early on' to the NCI pain line). Every ICMR/Lok Sabha, IJMR, WHO-IARC, PIB HPV and NP-NCD figure verified by both gates; all fixes applied in daily/drafts/cancer-symptoms/; dropped per the gate rule, owner may ask for it to be re-gated."
     }
   ],
-  "pendingImages": [],
+  "pendingImages": [
+    "what-is-pil",
+    "nirf-vs-naac-vs-nba",
+    "area-of-a-rhombus"
+  ],
   "preparedImages": {
     "how to stop procrastinating": {
       "id": "c0f544_54c5cc8fb1e545f9a4c89f8d7a5da9f0~mv2.jpg",
@@ -977,7 +1003,8 @@
     11,
     12,
     13,
-    16
+    16,
+    17
   ],
   "skippedCivics": [
     {
@@ -1035,7 +1062,8 @@
     39,
     40,
     42,
-    43
+    43,
+    44
   ],
   "skippedNiche": [
     {
@@ -1057,6 +1085,10 @@
     {
       "order": 41,
       "reason": "Shoe size chart draft failed the gate twice on 28 Nov (gate 1: Adidas vs Nike/Nivia mm gap overstated as 3-5 mm and UK 4 EU attribution reversed; gate 2: measuring steps credited to both Nike and Walkaroo though Nike says big toe and no evening advice, Walkaroo re-measuring advice split by age, UK 6 comparison wrong, Adidas kids' age-band names). All fixes applied in daily/drafts/shoe-size/; dropped per the gate rule, owner may ask for it to be re-gated."
+    },
+    {
+      "order": 45,
+      "reason": "New Aadhaar App draft failed the gate twice on 30 Nov (gate 1: two misquotes, UIDAI fee circular 'online or at Enrolment Centre' vs 'in online mode or at Aadhaar Enrolment Centre', app FAQ 'the applicable charge' vs 'the prescribed charges'; gate 2: FAQ 'last updated' date stale (18 Sep 2026, not 30 Jun) and the 4 crore download figure superseded by ~7.5 crore in Nov 2026). All fees, free windows and features verified against UIDAI/PIB; all fixes applied in daily/drafts/aadhaar-app/; dropped per the gate rule, owner may ask for it to be re-gated."
     }
   ],
   "usedOwner": [
