@@ -299,7 +299,7 @@ from `pendingImages`.
 Run `wix-preview/prerender/deploy.js` verbatim as `code` (`hasMutations: true`) with
 `files` = `=== FILE: edits.json ===` / `[]` / `§END`. It pre-renders every article (including
 today's), updates the sitemap and adds the `/post/<slug>` addresses. Check that the result says
-`published: true` and that `pages` went up by the number of articles published today.
+`published: true`. Since 30 Nov 2026 only the newest 300 articles get a pre-rendered page (`KEEP` in deploy.js; `PIN` lists any older ones to keep), so `pages` stays at 300 and the oldest drop out to the regular article page (`/post.html?slug=`), with their redirects repointed by the same run.
 **Size limit (27 Nov 2026):** the uploaded site may hold at most 20 MB (Wix's limit for uploaded
 sites; buying media storage doesn't raise it). After the 27 Nov slimming the rebuild writes about
 18.6 MB, and each new article adds roughly 35–40 KB. Report the result's `mb` in the log. If `mb` is

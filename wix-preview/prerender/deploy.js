@@ -173,7 +173,11 @@ async () => {
     return (typeof c === "string" && c ? c : p.excerpt || String(p.contentText || "")).slice(0, 500);
   };
   const slugs = new Set(posts.map((p) => p.slug));
-  const pre = MODE === "test" ? new Set(TEST) : slugs;
+  // Only the newest KEEP articles (plus PIN) get a pre-rendered page: Wix static hosting refuses a
+  // site over 20 MiB (owner's decision, 30 Nov 2026). Older articles open through /post.html?slug=.
+  const KEEP = 300;
+  const PIN = [];
+  const pre = MODE === "test" ? new Set(TEST) : new Set([...[...posts].sort((a, b) => String(b.firstPublishedDate).localeCompare(String(a.firstPublishedDate))).slice(0, KEEP).map((p) => p.slug), ...PIN.filter((s) => slugs.has(s))]);
   // Every article keeps its old address, /post/<slug>: canonical, sitemap, links and
   // the address bar all use it. The page itself is the file /post/<slug>.html, which
   // the /post/<slug> redirect (and a click on any link, via site.js) opens.
@@ -629,11 +633,13 @@ async () => {
   // ---------------------------------------------------------------- upload
   // Pages of articles that are no longer published are removed.
   const del = listing.filter((p) => p === "post/zz-test3" || (MODE === "all" && /^post\/.+\.html$/.test(p) && !out[p]));
-  if (del.length > 10) throw Error(`refusing to delete ${del.length} article pages; check the posts query`);
+  // Pages of older articles that dropped out of the newest KEEP are expected; refuse only if many pages of unknown articles would go.
+  const gone = del.filter((p) => !slugs.has(p.replace(/^post\//, "").replace(/\.html$/, "")));
+  if (gone.length > 10) throw Error(`refusing to delete ${gone.length} pages of unknown articles; check the posts query`);
   const patchFiles = Object.entries(out).map(([path, content]) => ({ path, content }));
   const bytes = patchFiles.reduce((n, f) => n + f.content.length, 0);
   const res = await F.patch({ files: patchFiles, deletePaths: del });
-  const report = { skippedOptionalEdits: skipped.length, mode: MODE, pages: Object.keys(out).filter((p) => p.startsWith("post/")).length, files: patchFiles.length, mb: +(bytes / 1e6).toFixed(2), published: res.published, summary: { added: res.summary.added.length, replaced: res.summary.replaced.length, deleted: res.summary.deleted, unchanged: res.summary.unchanged.length } };
+  const report = { prerendered: pre.size, removedPages: del.length, skippedOptionalEdits: skipped.length, mode: MODE, pages: Object.keys(out).filter((p) => p.startsWith("post/")).length, files: patchFiles.length, mb: +(bytes / 1e6).toFixed(2), published: res.published, summary: { added: res.summary.added.length, replaced: res.summary.replaced.length, deleted: res.summary.deleted, unchanged: res.summary.unchanged.length } };
 
   // ---------------------------------------------------------------- redirects
   if (MODE === "all") {
@@ -642,9 +648,9 @@ async () => {
     for (const r of all) {
       const from = r.from || "";
       let m = from.match(/^\/post\/([^/]+)$/), target = null;
-      if (m) { let s = m[1]; try { s = decodeURIComponent(s); } catch {} if (pre.has(s) && !/\.html$/.test(s)) target = filePath(s); }
+      if (m) { let s = m[1]; try { s = decodeURIComponent(s); } catch {} if (slugs.has(s) && !/\.html$/.test(s)) target = filePath(s); }
       const t = (r.to || "").match(/^\/post\.html\?slug=([^&#]+)$/);
-      if (!target && t) { let s = t[1]; try { s = decodeURIComponent(s); } catch {} if (pre.has(s)) target = filePath(s); }
+      if (!target && t) { let s = t[1]; try { s = decodeURIComponent(s); } catch {} if (slugs.has(s)) target = filePath(s); }
       if (target && r.to !== target) wanted.push({ from, to: target, options: { ...(r.options || {}), forceReplace: true } });
     }
     // Articles that never had a redirect get one too.
@@ -657,7 +663,7 @@ async () => {
       const r = await wix.request({ method: "POST", url: API + "/seo-redirects-service/v1/bulk/redirects/create", body: { redirects: [{ from: "/submit-article", to: "/submit-article.html" }] } });
       report.submitRedirect = r.bulkActionMetadata;
     }
-    for (const s of pre) { const from = "/post/" + encodeURIComponent(s); if (!have.has(from) && slugs.has(s)) wanted.push({ from, to: filePath(s), options: { forceReplace: true } }); }
+    for (const s of slugs) { const from = "/post/" + encodeURIComponent(s); if (!have.has(from) && slugs.has(s)) wanted.push({ from, to: filePath(s), options: { forceReplace: true } }); }
     // Topic addresses open the pre-rendered topic pages.
     const topicSlugs = new Set(catsUsed.map((c) => c.slug));
     for (const r of all) {

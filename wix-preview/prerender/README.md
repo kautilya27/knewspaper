@@ -28,7 +28,9 @@ publishing new articles so they get their own page (until then they open at
 Redirect note: Wix's bulk create does not honour `forceReplace`; to change
 where existing redirects point, delete them and create them again.
 
-Size limit: Wix static hosting refuses a site over 20 MiB or 2,000 files. The
+Size limit: Wix static hosting refuses a site over 20 MiB or 2,000 files. Since 30 Nov 2026
+only the newest 300 articles (`KEEP`, plus any slugs in `PIN`) are pre-rendered; older ones open
+through `/post.html?slug=` and their `/post/<slug>` redirects point there (12.9 MB after the change). The
 351 article pages are about 12 MB, so the stylesheet is not inlined into each
 page (that alone added about 7 MB).
 
