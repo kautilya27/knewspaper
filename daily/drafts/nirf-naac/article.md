@@ -23,7 +23,7 @@ According to the Ministry of Education's release for India Rankings 2025, NIRF s
 |---|---|---|
 | Teaching, Learning & Resources (TLR) | 30% | Faculty-student ratio, faculty with PhDs, money spent |
 | Research & Professional Practice (RP) | 30% | Publications, citations, patents |
-| Graduation Outcomes (GO) | 20% | University exam results and PhD graduates (in category lists such as Colleges and Engineering, also placements, higher studies and median salary) |
+| Graduation Outcomes (GO) | 20% | Placements and higher studies, median salary, university exam results and PhD graduates |
 | Outreach & Inclusivity (OI) | 10% | Students from other states, women, economically and socially challenged students, disability access |
 | Perception (PR) | 10% | How employers and academic peers rate the institution |
 

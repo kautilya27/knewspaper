@@ -46,7 +46,8 @@
     77,
     80,
     82,
-    87
+    87,
+    88
   ],
   "published": [
     {
@@ -818,6 +819,27 @@
       "title": "Area of a Rhombus: 3 Formulas, Why ½d₁d₂ Works, Missing Diagonal and Worked Examples",
       "source": "plan #87",
       "cover": true
+    },
+    {
+      "date": "2026-12-01",
+      "slug": "workout-journal",
+      "title": "Workout Journal: What to Log, a Sample Table and How to Check Your Week Against WHO and ICMR Targets",
+      "source": "plan #88",
+      "cover": false
+    },
+    {
+      "date": "2026-12-01",
+      "slug": "background-verification-process",
+      "title": "Background Verification in India: What Companies Check (UAN, DigiLocker, DPDP) and How to Prepare",
+      "source": "niche #46",
+      "cover": false
+    },
+    {
+      "date": "2026-12-01",
+      "slug": "check-food-adulteration-at-home",
+      "title": "How to Check Food Adulteration at Home: FSSAI's DART Tests for Milk, Ghee, Honey, Spices and More",
+      "source": "niche #47",
+      "cover": false
     }
   ],
   "skippedPlan": [
@@ -976,9 +998,21 @@
     {
       "order": 85,
       "reason": "Cancer symptoms draft failed the gate twice on 29 Nov (gate 1: NCI advice misquoted as 'symptoms last for a couple of weeks' instead of 'do not get better after a few weeks'; gate 2: FAQ added 'especially early on' to the NCI pain line). Every ICMR/Lok Sabha, IJMR, WHO-IARC, PIB HPV and NP-NCD figure verified by both gates; all fixes applied in daily/drafts/cancer-symptoms/; dropped per the gate rule, owner may ask for it to be re-gated."
+    },
+    {
+      "order": 86,
+      "reason": "Relationship Help: vague query; top results (HelpGuide-style) are broad generic advice and a safe Indian version would mostly be a list of helplines; no information gain (judged 1 Dec without drafting)"
+    },
+    {
+      "order": 89,
+      "reason": "Words to Describe Yourself draft failed the gate twice on 1 Dec (gate 1: SSB Self Description Test format attributed to The Tribune, which doesn't say it; gate 2: excerpt promised sample five-word answers the article doesn't have). Content otherwise passed both gates; all fixes applied in daily/drafts/words-to-describe-yourself/; dropped per the gate rule, owner may ask for it to be re-gated."
     }
   ],
-  "pendingImages": [],
+  "pendingImages": [
+    "workout-journal",
+    "background-verification-process",
+    "check-food-adulteration-at-home"
+  ],
   "preparedImages": {
     "how to stop procrastinating": {
       "id": "c0f544_54c5cc8fb1e545f9a4c89f8d7a5da9f0~mv2.jpg",
@@ -1018,6 +1052,10 @@
     {
       "order": 15,
       "reason": "Fiscal deficit draft failed the gate twice on 28 Nov (gate 1: ICRA's Aditi Nayar quote went beyond her words; D K Srivastava's view misstated as 'less transparent'; gate 2: Pronab Sen statement not found in the cited Business Standard pieces; Srivastava 'debt above safe levels for years' paraphrase beyond his text). All figures verified against Budget at a Glance 2026-27; all fixes applied in daily/drafts/fiscal-deficit/; dropped per the gate rule, owner may ask for it to be re-gated. April-October 2026 CGA data due 30 Nov would need adding."
+    },
+    {
+      "order": 18,
+      "reason": "Lok Sabha vs Rajya Sabha draft failed the gate twice on 1 Dec (gate 1: delimitation paragraph lacked the 4 pm vote status and women's reservation, and PRS's figure is 815 not 816; gate 2: women's reservation described as created by the 132nd Amendment Bill though it exists since the 106th Amendment (2023), and the Rajya-Sabha-alone emergency approval line omitted that the new Lok Sabha must approve within 30 days). All fixes applied in daily/drafts/lok-sabha-vs-rajya-sabha/; the delimitation paragraph must be updated with the 1 Dec Lok Sabha vote result before any re-gate; dropped per the gate rule, owner may ask for it to be re-gated."
     }
   ],
   "usedNiche": [
@@ -1059,7 +1097,9 @@
     40,
     42,
     43,
-    44
+    44,
+    46,
+    47
   ],
   "skippedNiche": [
     {

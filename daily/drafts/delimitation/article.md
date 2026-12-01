@@ -1,6 +1,6 @@
 **Quick answer:** The Delimitation (Second) Bill, 2026 would raise every state's Lok Sabha seats by the same 50%, so the five southern states (Tamil Nadu, Kerala, Karnataka, Andhra Pradesh and Telangana) would keep roughly the share they have today, about 24%. What it does not stop is the numerical gap with the large northern states growing. Its freeze on each state's share also runs only until 2051. The south's deeper worry is a seat split based on population, which would cut its share to about 20.5%, according to PRS Legislative Research's projections from the 2011 census.
 
-The Union Cabinet cleared the bill and a companion Constitution (132nd Amendment) Bill on 27 November 2026. Both, along with the Union Territories Laws (Amendment) Second Bill, 2026, were introduced in the Lok Sabha on 30 November, according to All India Radio, which reported that voting is slated before the session adjourns on 3 December. The state-wise seat figures below are from the government's graphic as reported; this article will be updated after the vote.
+The Union Cabinet cleared the bill and a companion Constitution (132nd Amendment) Bill on 27 November 2026. Both, along with the Union Territories Laws (Amendment) Second Bill, 2026, were introduced in the Lok Sabha on 30 November and debated past midnight. As of the morning of 1 December, the Lok Sabha had not yet voted; the vote was scheduled for 4 pm that day, according to All India Radio and ETV Bharat. If Parliament passes the amendment, it will also need ratification by half the state legislatures. The state-wise seat figures below are from the government's graphic as reported; this article will be updated after the vote.
 
 ## Why seats were frozen in the first place
 
@@ -26,7 +26,7 @@ Based on reports in The Wire, Open magazine, Greater Kashmir (with ANI inputs) a
 - **Women's reservation.** One-third of seats would be reserved for women, rotating among constituencies, with Greater Kashmir reporting the target as the 2029 general election.
 - **A three-member Delimitation Commission.** It would be headed by a serving or former Supreme Court judge, with the Chief Election Commissioner (or an Election Commissioner) and a state election commissioner. Each state would also have ten non-voting associate members, five MPs and five MLAs, according to The Wire.
 
-**Why 816 and not 850?** Fifty per cent more than 543 is about 815. A state-wise graphic shared by the Union Minister of State for Law totals 816, according to Pragativadi, matching the government's April figure. 850 is the new ceiling, not the expected size. The bill text does not say how odd seat counts (Madhya Pradesh's 29 becomes 43.5) are rounded; the government's graphic rounds them up.
+**Why 816 and not 850?** Fifty per cent more than 543 is about 815. A state-wise graphic shared by the Union Minister of State for Law totals 816, according to Pragativadi, matching the government's April figure. 850 is the new ceiling, not the expected size. The bill text does not say how odd seat counts (Madhya Pradesh's 29 becomes 43.5) are rounded; the government's graphic rounds some up (Tamil Nadu's 58.5 becomes 59) and others down, which is how it totals 816 rather than the 824 that rounding every half up would give.
 
 Because this is a constitutional amendment, Article 368 requires each House to pass it "by a majority of the total membership of that House" and by "not less than two-thirds of the members of that House present and voting".
 
@@ -46,7 +46,7 @@ The second-bill column is from the government graphic reported by Pragativadi. T
 | Madhya Pradesh | 29 | 43–44 | 32 | 48 |
 | Maharashtra | 48 | 72 | 50 | 75 |
 
-Doing the arithmetic on these figures, the five southern states hold 129 of 543 seats today (23.8%). That would be 195 of 816 under the second bill (23.9%) and 167 of 813 under a population-based split (20.5%). Uttar Pradesh, Bihar, Madhya Pradesh and Rajasthan together hold 32.0% today and would hold about 32.1% under the second bill. A population-based split would raise that to 36.4%.
+Doing the arithmetic on these figures, the five southern states hold 129 of 543 seats today (23.8%). That would be 195 of 816 under the second bill (23.9%) and 167 of 813 under a population-based split (20.5%). Uttar Pradesh, Bihar, Madhya Pradesh and Rajasthan together hold 32.0% today and would hold about 32% under the second bill. A population-based split would raise that to 36.4%.
 
 So on shares, the second bill largely keeps today's balance. Reports so far do not support the claim that it reduces the south's share.
 
