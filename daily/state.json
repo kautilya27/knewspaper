@@ -825,21 +825,21 @@
       "slug": "workout-journal",
       "title": "Workout Journal: What to Log, a Sample Table and How to Check Your Week Against WHO and ICMR Targets",
       "source": "plan #88",
-      "cover": false
+      "cover": true
     },
     {
       "date": "2026-12-01",
       "slug": "background-verification-process",
       "title": "Background Verification in India: What Companies Check (UAN, DigiLocker, DPDP) and How to Prepare",
       "source": "niche #46",
-      "cover": false
+      "cover": true
     },
     {
       "date": "2026-12-01",
       "slug": "check-food-adulteration-at-home",
       "title": "How to Check Food Adulteration at Home: FSSAI's DART Tests for Milk, Ghee, Honey, Spices and More",
       "source": "niche #47",
-      "cover": false
+      "cover": true
     }
   ],
   "skippedPlan": [
@@ -1008,11 +1008,7 @@
       "reason": "Words to Describe Yourself draft failed the gate twice on 1 Dec (gate 1: SSB Self Description Test format attributed to The Tribune, which doesn't say it; gate 2: excerpt promised sample five-word answers the article doesn't have). Content otherwise passed both gates; all fixes applied in daily/drafts/words-to-describe-yourself/; dropped per the gate rule, owner may ask for it to be re-gated."
     }
   ],
-  "pendingImages": [
-    "workout-journal",
-    "background-verification-process",
-    "check-food-adulteration-at-home"
-  ],
+  "pendingImages": [],
   "preparedImages": {
     "how to stop procrastinating": {
       "id": "c0f544_54c5cc8fb1e545f9a4c89f8d7a5da9f0~mv2.jpg",

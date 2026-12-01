@@ -1256,3 +1256,10 @@ Image prompts:
 - Workout Journal: What to Log, a Sample Table and How to Check Your Week Against WHO and ICMR Targets: create image for this article topic without any text
 - Background Verification in India: What Companies Check (UAN, DigiLocker, DPDP) and How to Prepare: create image for this article topic without any text
 - How to Check Food Adulteration at Home: FSSAI's DART Tests for Milk, Ghee, Honey, Spices and More: create image for this article topic without any text
+
+### 2026-12-01 (after the morning run): covers from the owner for today's articles
+The owner sent three images in chat. Converted to WebP (q80, original sizes), saved in `daily/images/`, imported into Wix Media from the repo's raw URL (commit 3156627), and set as covers:
+- workout-journal → c0f544_7d0586c8c8bb48949dc68a7d3f400a44~mv2.webp (1536×1024; spiral log with a strength/run/cycle/yoga grid, dumbbells, shaker, a week calendar with ticks, target clipboard, fruit; no text). Note: the smartwatch shows activity rings that closely resemble Apple's.
+- background-verification-process → c0f544_036604382d3f40e296205646069e270c~mv2.webp (1536×1024; laptop profile check with a magnifier, ID card, cloud-folder phone app, shield and lock, cap and books, checklist, certificate; no text). Note: the clipboard logo resembles EPFO's emblem, and the ID card carries the State Emblem (Lion Capital) and a tricolour like an Aadhaar card.
+- check-food-adulteration-at-home → c0f544_5a9fbc3d10c2454e9669c32477461cf5~mv2.webp (1536×1024; milk jug, a dropper turning milk blue-purple, ghee, honey drop in water, turmeric, chilli, pepper, a magnifier on turmeric powder; no text). Note: it also shows a dropper-bottle test kit and colour strip, which DART doesn't use.
+All three set to cover true in `state.published` and removed from `pendingImages` (now empty). The pre-render rebuild is left to the 2 Dec morning run, so the pre-rendered pages show these covers from then.
