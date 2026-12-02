@@ -1,0 +1,28 @@
+# Notes: epf-withdrawal-rules (niche #49, finance)
+
+## Sources for key facts
+- CBT 238th meeting, 13 Oct 2025 (13 provisions to 3 categories, up to 100% of eligible balance, education 10x / marriage 5x, 12 months' service, no reason for special circumstances, 25% minimum balance, no documents, premature final settlement 2 to 12 months, pension withdrawal 2 to 36 months): https://www.epfindia.gov.in/site_docs/PDFs/EPFO_PRESS_RELEASES/PressBrief_MOL&EChairs238thMeetingCBT_EPF_13102025.pdf
+- EPFO/MoLE clarification of 15 Oct 2025 (75% anytime, unemployment 75% immediately + 25% after a year, full withdrawal events, EPS 10 years, 8.25%): https://www.epfindia.gov.in/site_docs/PDFs/EPFO_PRESS_RELEASES/PressBrief_MOL&EEmphasizesBenefitsOfEPFOReforms_15102025.pdf
+- EPFO X post quoted (75% immediately if unemployed, 25% after 12 months): https://www.business-standard.com/finance/personal-finance/epfo-pf-withdrawal-rules-clarifies-umemployment-updates-finance-125101600654_1.html
+- EPF Scheme 2026 notified 29 Jun 2026 under Code on Social Security 2020, replaces 1952 scheme: https://newsonair.gov.in/central-govt-notifies-employees-provident-fund-scheme-2026/ ; https://www.ey.com/en_in/technical/alerts-hub/2026/07/new-employees-provident-funds-scheme-and-amnesty-2026-notified
+- Scheme 2026 text summaries (25% of aggregate contributions as minimum balance; 12 months' membership; final withdrawal at 55, incapacity, migration; leaver "shall not be eligible to withdraw for a period of 12 months"; EPS withdrawal benefit after 36 months or superannuation): https://assets.kpmg.com/content/dam/kpmgsites/in/pdf/2026/07/KPMG-Flash-News-New-Social-Security-Schemes-2026.pdf
+- Category table details (G.S.R. 525(E); illness no cap, education 10, marriage 5, housing 5, special circumstances 2 per FY; minimum ₹1,000; 20-day settlement, 12% penal interest; retrenchment/VRS as full-withdrawal events): https://www.zoho.com/in/payroll/academy/taxes-and-compliance/epf-scheme-2026-guide.html ; https://www.angelone.in/news/personal-finance/new-epf-scheme-2026-simpler-pf-withdrawal-rules-1-year-eligibility-and-25-percent-minimum-balance-explained ; https://businesstoday.in/personal-finance/news/story/epfo-2026-8-key-changes-to-pf-rules-covering-withdrawals-claims-service-and-nomination-548065-2026-08-08
+- CBT 240th meeting, 19 Nov 2026 (minimum balance 25% to 10%, final withdrawal wait 12 months to 2 months, SWP, pending notification): https://www.deccanherald.com/business/epfo-cuts-min-pf-balance-requirement-to-10-from-25-4224594 ; https://dailypioneer.com/page1/big-pf-relief-epfo-cuts-minimum-balance-to-10 ; https://www.businesstoday.in/personal-finance/story/epf-withdrawal-rules-change-how-much-more-can-you-withdraw-after-minimum-balance-falls-to-10-568572-2026-11-19
+- Auto-settlement limit ₹1 lakh to ₹5 lakh (June 2025): https://labour.gov.in/sites/default/files/pib2139291.pdf (search result; reported by Business Today / Tribune 24 Jun 2025)
+- TDS: old s.192A text (10%, ₹50,000): https://www.incometaxindia.gov.in/w/section-192a ; new Section 392(7) of IT Act 2025: https://blog.tdsman.com/2026/04/tds-on-epf-withdrawal-section-3927-section-192a/ and https://taxguru.in/income-tax/tds-rates-income-tax-act-2025-1-april-2026.html
+- Form 121 replaces 15G/15H from tax year 2026-27 (declaration under s.393(6)): https://freepressjournal.in/business/epf-tds-exemption-rules-change-form-121-replaces-forms-15g-and-15h-from-tax-year-202627
+- Rejections ~174 lakh of ~796 lakh claims in 2024-25 (EPFO annual report, via Business Today) and common reasons: https://www.businesstoday.in/personal-finance/news/story/epfos-instant-pf-withdrawal-promise-has-a-catch-one-in-five-claims-still-gets-rejected-541466-2026-07-07
+
+## Information gain vs top results
+Top results (Bajaj Finserv, Groww, BankBazaar, ClearTax, Paytm, PensionBazaar) mostly still list the old 13 purpose-wise rules (5-7 years' service, 50% of own share, 36x wages etc.) or describe Oct 2025 as a "proposal". None combine: the notified EPF Scheme 2026 (June 2026) as current law; the 19 Nov 2026 CBT decision (10% / 2 months) clearly marked as pending; one table of the 3 categories with limits, frequency and service; a worked 25% vs 10% example; the new TDS section 392(7) and Form 121; and a reason-to-fix rejection table.
+
+## Not verified / caveats
+- PIB release for the 240th CBT meeting not fetched directly; relied on Deccan Herald, The Pioneer, Business Today. No evidence found (as of 2 Dec 2026) that the 10% / 2-month change has been notified.
+- Effective date of EPF Scheme 2026: sources differ (29 Jun per Newsonair/Deccan Chronicle; 1 Jul per EY). Article says "end of June 2026" and "notified 29 June".
+- Gazette text not read directly; category frequencies from Zoho/Angel One summaries. Marriage coverage (self/children/siblings) is from the old scheme; not confirmed for 2026 text.
+- How the 12-month final-settlement wait interacts with the 75% immediate withdrawal: article relies on EPFO's Oct 2025 clarification.
+- Exact rate when PAN is not linked under the 2025 Act left as "a higher rate" (sources say 20% / MMR).
+- Tax exceptions (ill health, business discontinued, cause beyond control) are the long-standing Rule 8 of Fourth Schedule conditions; 2025 Act schedule numbering not verified, so no section cited.
+- Whether Form 121 can be uploaded in the claim form on the portal (previously Form 15G upload) not confirmed.
+- UPI-based PF withdrawal: reports conflict (testing vs rolled out); left out.
+- Wage ceiling rise to ₹25,000 (per task note, PIB 23 Sep 2026) not used; not relevant to withdrawal rules and not independently checked.
