@@ -1281,3 +1281,9 @@ Day total before this run: 0. **2 published** (day total 2). Chrome/ChatGPT tool
 Image prompts:
 - Speed Distance Time Triangle: Formula, km/h to m/s (5/18), Train Problems and Average Speed: create image for this article topic without any text
 - EPF Withdrawal Rules: How Much You Can Withdraw, When and How to Claim Online: create image for this article topic without any text
+
+### 2026-12-02 (after the morning run): covers from the owner for today's articles
+The owner sent two images in chat. Converted to WebP (q80, original sizes), saved in `daily/images/`, imported into Wix Media from the repo's raw URL (commit 9482b15), and set as covers:
+- epf-withdrawal-rules → c0f544_5c5de1288d6f4e27888c662042a9ee1c~mv2.webp (1536×1024; laptop showing a gear with an umbrella over a family and a rupee stack, coin jar with ₹, checklist, calendar, hourglass, phone with a bank icon; no text). Note: the gear-and-umbrella icon looks like a generic social-security symbol, not EPFO's logo.
+- speed-distance-time-triangle → c0f544_e6d23962271e4e11abc0497b69941ad0~mv2.webp (1536×1024; a triangle with a stopwatch on top, a map route bottom-left and a speedometer bottom-right, a train and a car behind, books, notebook, calculator; no text). Note: the picture puts time at the top, while the article's triangle has distance at the top.
+Both set to cover true in `state.published` and removed from `pendingImages` (now empty). The pre-render rebuild is left to the 3 Dec morning run, so the pre-rendered pages show these covers from then.

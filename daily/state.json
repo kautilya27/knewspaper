@@ -847,14 +847,14 @@
       "slug": "speed-distance-time-triangle",
       "title": "Speed Distance Time Triangle: Formula, km/h to m/s (5/18), Train Problems and Average Speed",
       "source": "plan #92",
-      "cover": false
+      "cover": true
     },
     {
       "date": "2026-12-02",
       "slug": "epf-withdrawal-rules",
       "title": "EPF Withdrawal Rules: How Much You Can Withdraw, When and How to Claim Online",
       "source": "niche #49",
-      "cover": false
+      "cover": true
     }
   ],
   "skippedPlan": [
@@ -1027,10 +1027,7 @@
       "reason": "Asthma Symptoms and Causes draft failed the gate twice on 2 Dec (gate 1: spirometry reversibility line credited to NHS, which doesn't say it, and COPD table row said smoking 'not usually linked' to asthma; gate 2: FAQ misstated the MoHFW AQI advisory bands, starting discomfort at Moderate and skipping the Poor band). All statistics (Lancet 2018, Lung India 2022/GBD 2019, Global Asthma Report, NFHS via Economic Survey) verified by both gates; all fixes applied in daily/drafts/asthma/; dropped per the gate rule, owner may ask for it to be re-gated."
     }
   ],
-  "pendingImages": [
-    "speed-distance-time-triangle",
-    "epf-withdrawal-rules"
-  ],
+  "pendingImages": [],
   "preparedImages": {
     "how to stop procrastinating": {
       "id": "c0f544_54c5cc8fb1e545f9a4c89f8d7a5da9f0~mv2.jpg",
