@@ -1313,3 +1313,10 @@ Image prompts:
 - How Is the President of India Elected? The Electoral College and the Value of Each Vote: create image for this article topic without any text
 - How to Calculate CBSE Class 10 Percentage: Best of Five, Skill Subject and Two-Exam Rules: create image for this article topic without any text
 - How to Declutter Your Home: Where Things Go in India: create image for this article topic without any text
+
+### 2026-12-03 (after the morning run): covers from the owner for today's articles
+The owner sent three images in chat. Converted to WebP (q80, original sizes), saved in `daily/images/`, imported into Wix Media from the repo's raw URL (commit 758d119), and set as covers with `set-cover-template.js`:
+- how-is-the-president-of-india-elected → c0f544_e635da22fa3c4a969b9b131a65f23680~mv2.webp (1536×1024; Rashtrapati Bhavan behind, two Parliament buildings in circles feeding an "electors" icon, a hand dropping a ticked ballot into a box, a balance scale with groups of people, calculator, books, Indian flag; no text). No identifiable person (only an anonymous hand), in line with the civics image rule.
+- cbse-class-10-percentage-calculation → c0f544_f6f013d945c1415ebcd336f95d97eb1e~mv2.webp (1536×1024; clipboard table with ticks and one gear row, an arrow to a gold % sign, calculator, books, notebook with pass/fail papers, a four-of-five star bar, trophy; no text). Note: the star rating and gear row don't match anything in the article; harmless.
+- how-to-declutter-your-home → c0f544_82699065744347e2aae07a2bf963242e~mv2.webp (1536×1024; a messy living room on the left, an arrow to a tidy room with labelled-free baskets of clothes, books, toiletries and toys on the right; no text).
+All three set to cover true in `state.published` and removed from `pendingImages` (now empty). The pre-render rebuild is left to the 4 Dec morning run, so the pre-rendered pages show these covers from then.

@@ -862,21 +862,21 @@
       "slug": "how-is-the-president-of-india-elected",
       "title": "How Is the President of India Elected? The Electoral College and the Value of Each Vote",
       "source": "civics #20",
-      "cover": false
+      "cover": true
     },
     {
       "date": "2026-12-03",
       "slug": "cbse-class-10-percentage-calculation",
       "title": "How to Calculate CBSE Class 10 Percentage: Best of Five, Skill Subject and Two-Exam Rules",
       "source": "niche #51",
-      "cover": false
+      "cover": true
     },
     {
       "date": "2026-12-03",
       "slug": "how-to-declutter-your-home",
       "title": "How to Declutter Your Home: Where Things Go in India",
       "source": "plan #93",
-      "cover": false
+      "cover": true
     }
   ],
   "skippedPlan": [
@@ -1053,11 +1053,7 @@
       "reason": "Dopamine draft failed the gate twice on 3 Dec (gate 1: Schultz's Japanese drinks-machine example misdescribed, Tele-MANAS source called a Health Ministry release though it is a PIB backgrounder; gate 2: SHUT clinic described as India's first service for 'excessive technology use' while Deccan Herald says it began for excessive gaming). All Cleveland Clinic, Harvard Health, Britannica, NHS, NIDA, Berridge and Sherman 2016 attributions verified by both gates; all fixes applied in daily/drafts/dopamine/; dropped per the gate rule, owner may ask for it to be re-gated."
     }
   ],
-  "pendingImages": [
-    "how-is-the-president-of-india-elected",
-    "cbse-class-10-percentage-calculation",
-    "how-to-declutter-your-home"
-  ],
+  "pendingImages": [],
   "preparedImages": {
     "how to stop procrastinating": {
       "id": "c0f544_54c5cc8fb1e545f9a4c89f8d7a5da9f0~mv2.jpg",
