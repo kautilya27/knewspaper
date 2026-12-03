@@ -1320,3 +1320,11 @@ The owner sent three images in chat. Converted to WebP (q80, original sizes), sa
 - cbse-class-10-percentage-calculation → c0f544_f6f013d945c1415ebcd336f95d97eb1e~mv2.webp (1536×1024; clipboard table with ticks and one gear row, an arrow to a gold % sign, calculator, books, notebook with pass/fail papers, a four-of-five star bar, trophy; no text). Note: the star rating and gear row don't match anything in the article; harmless.
 - how-to-declutter-your-home → c0f544_82699065744347e2aae07a2bf963242e~mv2.webp (1536×1024; a messy living room on the left, an arrow to a tidy room with labelled-free baskets of clothes, books, toiletries and toys on the right; no text).
 All three set to cover true in `state.published` and removed from `pendingImages` (now empty). The pre-render rebuild is left to the 4 Dec morning run, so the pre-rendered pages show these covers from then.
+
+### 2026-12-03 (afternoon): owner's guest article on choosing a home for long-term living
+The owner sent a .docx with "publish this article now". Published as sent: [How to Choose the Right Residential Property for Long-Term Living](https://www.knewspaper.in/post/choose-residential-property-for-long-term-living) (real-estate, Knewspaper Editorial Team, no gate, no FAQ). Not in `state.published`, not counted in the daily cap (owner content). Text, meta and the .docx in `daily/owner-articles/2026-12-03-residential-property/`.
+- Changes: bold section titles → H2; title from the docx's first line; slug, seoTitle, SEO description and excerpt written (the docx had none). Wording untouched, including the lower-case anchors.
+- Links: narangmulund.com and kalpataruthane.com do-follow, sheth-vasantlawns.com nofollow (19 Nov rule: first 2 do-follow), all bold, opening in a new tab.
+- Overlaps in subject with factors-before-buying-first-home (owner content of 24 Nov).
+- No cover. Image prompt: How to Choose the Right Residential Property for Long-Term Living: create image for this article topic without any text
+- Site rebuild: published true, 300 pages, mb 12.94, 1 old page dropped out (jeans-vs-cargos-which-streetwear-staple-should-men-rock), redirects 2 changed/2 ok. This also brings in today's three covers.
