@@ -48,7 +48,8 @@
     82,
     87,
     88,
-    92
+    92,
+    93
   ],
   "published": [
     {
@@ -855,6 +856,27 @@
       "title": "EPF Withdrawal Rules: How Much You Can Withdraw, When and How to Claim Online",
       "source": "niche #49",
       "cover": true
+    },
+    {
+      "date": "2026-12-03",
+      "slug": "how-is-the-president-of-india-elected",
+      "title": "How Is the President of India Elected? The Electoral College and the Value of Each Vote",
+      "source": "civics #20",
+      "cover": false
+    },
+    {
+      "date": "2026-12-03",
+      "slug": "cbse-class-10-percentage-calculation",
+      "title": "How to Calculate CBSE Class 10 Percentage: Best of Five, Skill Subject and Two-Exam Rules",
+      "source": "niche #51",
+      "cover": false
+    },
+    {
+      "date": "2026-12-03",
+      "slug": "how-to-declutter-your-home",
+      "title": "How to Declutter Your Home: Where Things Go in India",
+      "source": "plan #93",
+      "cover": false
     }
   ],
   "skippedPlan": [
@@ -1025,9 +1047,17 @@
     {
       "order": 90,
       "reason": "Asthma Symptoms and Causes draft failed the gate twice on 2 Dec (gate 1: spirometry reversibility line credited to NHS, which doesn't say it, and COPD table row said smoking 'not usually linked' to asthma; gate 2: FAQ misstated the MoHFW AQI advisory bands, starting discomfort at Moderate and skipping the Poor band). All statistics (Lancet 2018, Lung India 2022/GBD 2019, Global Asthma Report, NFHS via Economic Survey) verified by both gates; all fixes applied in daily/drafts/asthma/; dropped per the gate rule, owner may ask for it to be re-gated."
+    },
+    {
+      "order": 91,
+      "reason": "Dopamine draft failed the gate twice on 3 Dec (gate 1: Schultz's Japanese drinks-machine example misdescribed, Tele-MANAS source called a Health Ministry release though it is a PIB backgrounder; gate 2: SHUT clinic described as India's first service for 'excessive technology use' while Deccan Herald says it began for excessive gaming). All Cleveland Clinic, Harvard Health, Britannica, NHS, NIDA, Berridge and Sherman 2016 attributions verified by both gates; all fixes applied in daily/drafts/dopamine/; dropped per the gate rule, owner may ask for it to be re-gated."
     }
   ],
-  "pendingImages": [],
+  "pendingImages": [
+    "how-is-the-president-of-india-elected",
+    "cbse-class-10-percentage-calculation",
+    "how-to-declutter-your-home"
+  ],
   "preparedImages": {
     "how to stop procrastinating": {
       "id": "c0f544_54c5cc8fb1e545f9a4c89f8d7a5da9f0~mv2.jpg",
@@ -1049,7 +1079,8 @@
     12,
     13,
     16,
-    17
+    17,
+    20
   ],
   "skippedCivics": [
     {
@@ -1119,7 +1150,8 @@
     44,
     46,
     47,
-    49
+    49,
+    51
   ],
   "skippedNiche": [
     {
@@ -1149,6 +1181,10 @@
     {
       "order": 48,
       "reason": "Passport draft failed the gate twice on 2 Dec (gate 1: all fees were the pre-July 2026 schedule; Passports (Amendment) Rules 2026, G.S.R. 516(E), from 1 Jul 2026: ₹2,500 / ₹5,000 Tatkal total; also payment and ECR wording; gate 2: '14 years' claim credited to MEA/AIR, missing 10% discount for children up to 8 and over-60s, normal dispatch cell). All fixes applied in daily/drafts/passport-online/; dropped per the gate rule, owner may ask for it to be re-gated."
+    },
+    {
+      "order": 50,
+      "reason": "Model Tenancy Act draft failed the gate twice on 3 Dec (gate 1: left out the Union Territories, Chandigarh's extension of the Assam Tenancy Act, 2021 and J&K's Tenancy Act, 2025 in force since 15 Feb 2026; gate 2: Chandigarh status omitted the Punjab and Haryana High Court order of 29 May 2026 keeping the 6 May 2026 extension notification in abeyance, per Bar & Bench/Tribune 30 May 2026). All state facts (2023 Lok Sabha answer, PRS 2026-27 six-state list, Gujarat Rent Bill status, J&K dates) verified by both gates; all fixes applied in daily/drafts/model-tenancy-act/; dropped per the gate rule, owner may ask for it to be re-gated (check whether the Chandigarh stay has been lifted first)."
     }
   ],
   "usedOwner": [
