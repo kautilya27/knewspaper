@@ -884,28 +884,28 @@
       "slug": "anti-defection-law",
       "title": "What Is the Anti-Defection Law? The Tenth Schedule Explained, With Key Supreme Court Rulings",
       "source": "civics #21",
-      "cover": false
+      "cover": true
     },
     {
       "date": "2026-12-04",
       "slug": "how-to-activate-esim",
       "title": "How to Activate eSIM on Jio, Airtel, Vi and BSNL: Steps for iPhone and Android",
       "source": "niche #52",
-      "cover": false
+      "cover": true
     },
     {
       "date": "2026-12-04",
       "slug": "probation-period-rules",
       "title": "Probation Period Rules in India: Length, Notice, Leave, Confirmation and Termination",
       "source": "niche #53",
-      "cover": false
+      "cover": true
     },
     {
       "date": "2026-12-04",
       "slug": "heat-exhaustion-symptoms-causes",
       "title": "Heat Exhaustion: Symptoms, Causes, First Aid and When It Becomes Heat Stroke",
       "source": "plan #95",
-      "cover": false
+      "cover": true
     }
   ],
   "skippedPlan": [
@@ -1086,12 +1086,7 @@
       "reason": "New Teacher Resume draft failed the gate twice on 4 Dec (gate 1: KVS TGT B.Ed 50% cut-off not in KVS rules, integrated-degree acceptance overstated (RIE/NCERT only), one-year B.Ed presented as approved though only draft, older CTET certificates' retrospective lifetime validity left out; gate 2: one-year B.Ed still presented as a live proposal though the Education Ministry told the Lok Sabha on 23 Mar 2026 there is no such proposal). All fixes applied in daily/drafts/teacher-resume/; dropped per the gate rule, owner may ask for it to be re-gated."
     }
   ],
-  "pendingImages": [
-    "anti-defection-law",
-    "how-to-activate-esim",
-    "probation-period-rules",
-    "heat-exhaustion-symptoms-causes"
-  ],
+  "pendingImages": [],
   "preparedImages": {
     "how to stop procrastinating": {
       "id": "c0f544_54c5cc8fb1e545f9a4c89f8d7a5da9f0~mv2.jpg",

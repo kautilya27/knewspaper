@@ -1350,3 +1350,11 @@ Image prompts:
 - Probation Period Rules in India: Length, Notice, Leave, Confirmation and Termination: create image for this article topic without any text
 - Heat Exhaustion: Symptoms, Causes, First Aid and When It Becomes Heat Stroke: create image for this article topic without any text
 (Civics image: a symbolic scene, no real people — e.g. an empty legislature chamber with a gavel and a rulebook.)
+
+### 2026-12-04 (after the morning run): covers from the owner for today's articles
+The owner sent four images in chat. Converted to WebP (q80, original sizes), saved in `daily/images/`, imported into Wix Media from the repo's raw URL (commit 4c1a3c8), and set as covers with `set-cover-template.js`:
+- probation-period-rules → c0f544_05f0eb78d19f451380e996e1a14706fc~mv2.webp (1536×1024; a clipboard checklist ringed by icons for a handshake, a stopwatch, a calendar, a beach chair and a person leaving with a box; laptop, ID badge; no text).
+- heat-exhaustion-symptoms-causes → c0f544_7874b4d0a6314d92b8da213b8dbdcb07~mv2.webp (1536×1024; a sweating young man in the shade holding his head, towel round his neck, with water, lemons, an ice pack and a first-aid box; no text).
+- how-to-activate-esim → c0f544_daad2e62386c4539bccad1336605fc02~mv2.webp (1536×1024; an iPhone and an Android phone with glowing SIM chips and toggles). Note: it shows the Airtel, Jio, Vi and BSNL logos (the Vi logo reads "VI"), plus the Apple and Android logos, unlike the site's other covers, which avoid logos and text.
+- anti-defection-law → c0f544_0353b9cb391f4311b71198dfe6fb621d~mv2.webp (1536×1024; a balance with orange figures on one pan and blue figures on the other, one figure moving off to a red figure, a gavel, law books, the Indian flag, a Parliament model and the Supreme Court building; no text, no real people). Note: the orange/blue/red figures could be read as party colours by some readers; the article itself names no party.
+All four set to cover true in `state.published` and removed from `pendingImages` (now empty). The pre-render rebuild is left to the 5 Dec morning run, so the pre-rendered pages show these covers from then.
