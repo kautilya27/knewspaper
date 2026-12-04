@@ -73,7 +73,7 @@ According to the Lok Sabha Secretariat's booklet, the count goes like this:
 
 For example, if all 10,86,431 votes in 2022 had been valid, the quota would have been 5,43,216 (half is 5,43,215.5; drop the fraction, add one).
 
-The booklet also notes that the anti-defection law does not apply and that electors are not bound by a party whip.
+The booklet also notes that the [anti-defection law](https://www.knewspaper.in/post/anti-defection-law) does not apply and that electors are not bound by a party whip.
 
 ## Who can stand, and for how long
 
@@ -94,7 +94,7 @@ The [Constitution (132nd Amendment) Bill, 2026](https://prsindia.org/files/bills
 
 An earlier version, the Constitution (131st Amendment) Bill of 16 April 2026, would have tied Article 55 to whichever census Parliament chose by law, according to its Gazette text; it failed in the Lok Sabha on 17 April, LiveLaw reported.
 
-The Lok Sabha passed the 132nd Amendment Bill on 1 December 2026 by 363 votes to 166, according to ETV Bharat and All India Radio News. On the morning of 3 December, ETV Bharat reported that the Rajya Sabha was due to vote on it later that day. Because the bill changes Articles 54 and 55, Article 368 also requires ratification by at least half the state legislatures before it goes to the President for assent. (More on the [Delimitation (Second) Bill and the southern states](https://www.knewspaper.in/post/delimitation-bill-southern-states) and on [how a bill becomes law in India](https://www.knewspaper.in/post/how-a-bill-becomes-law-in-india).)
+The Lok Sabha passed the 132nd Amendment Bill on 1 December 2026 by 363 votes to 166, according to ETV Bharat and All India Radio News. The Rajya Sabha passed it on 3 December 2026 by 177 votes to 65, more than the two-thirds of members present and voting that a constitutional amendment needs, according to Outlook and The Hans India. Because the bill changes Articles 54 and 55, Article 368 also requires ratification by at least half the state legislatures before it goes to the President for assent. (More on the [Delimitation (Second) Bill and the southern states](https://www.knewspaper.in/post/delimitation-bill-southern-states) and on [how a bill becomes law in India](https://www.knewspaper.in/post/how-a-bill-becomes-law-in-india).)
 
 The bill also provides for a uniform 50% increase in Lok Sabha and assembly seats, according to All India Radio News. By the formula, with the 1971 population fixed, more MLAs means each MLA's vote is worth less, and more MPs means each MP's vote is worth less; each state's total weight stays about the same.
 
