@@ -50,7 +50,7 @@ The Tenth Schedule itself sets **no deadline** for step 4. That gap is behind mu
 
 ### The Telangana case and what followed
 
-The 2025 judgment concerned a group of 10 MLAs in Telangana accused of leaving the party on whose ticket they were elected. The Speaker was given three months on 31 July 2025 and rejected seven petitions in December 2025. On 6 February 2026, the court gave three weeks for the rest, warning it would otherwise "proceed to issue contempt". On 12 March 2026, it closed the contempt case as all petitions had been decided; some decisions were already challenged in the Telangana High Court, LiveLaw reported.
+The 2025 judgment concerned a group of 10 MLAs in Telangana accused of leaving the party on whose ticket they were elected. The Speaker was given three months on 31 July 2025 and rejected petitions against five MLAs in December 2025, two more on 15 January 2026 and one on 4 February 2026. On 6 February 2026, the court gave three weeks for the rest, warning it would otherwise "proceed to issue contempt". On 12 March 2026, it closed the contempt case as all petitions had been decided; some decisions were already challenged in the Telangana High Court, LiveLaw reported.
 
 ## What happened in 2026
 

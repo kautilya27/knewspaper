@@ -50,7 +50,9 @@
     88,
     92,
     93,
-    95
+    95,
+    96,
+    97
   ],
   "published": [
     {
@@ -906,6 +908,20 @@
       "title": "Heat Exhaustion: Symptoms, Causes, First Aid and When It Becomes Heat Stroke",
       "source": "plan #95",
       "cover": true
+    },
+    {
+      "date": "2026-12-05",
+      "slug": "math-equations",
+      "title": "Math Equations: Types, How to Solve Each (Worked Examples) and Where They Come in NCERT",
+      "source": "plan #97",
+      "cover": false
+    },
+    {
+      "date": "2026-12-05",
+      "slug": "what-is-lsd",
+      "title": "What Is LSD? Effects, Risks and Why It Is Illegal in India Under the NDPS Act",
+      "source": "plan #96",
+      "cover": false
     }
   ],
   "skippedPlan": [
@@ -1086,7 +1102,10 @@
       "reason": "New Teacher Resume draft failed the gate twice on 4 Dec (gate 1: KVS TGT B.Ed 50% cut-off not in KVS rules, integrated-degree acceptance overstated (RIE/NCERT only), one-year B.Ed presented as approved though only draft, older CTET certificates' retrospective lifetime validity left out; gate 2: one-year B.Ed still presented as a live proposal though the Education Ministry told the Lok Sabha on 23 Mar 2026 there is no such proposal). All fixes applied in daily/drafts/teacher-resume/; dropped per the gate rule, owner may ask for it to be re-gated."
     }
   ],
-  "pendingImages": [],
+  "pendingImages": [
+    "math-equations",
+    "what-is-lsd"
+  ],
   "preparedImages": {
     "how to stop procrastinating": {
       "id": "c0f544_54c5cc8fb1e545f9a4c89f8d7a5da9f0~mv2.jpg",
@@ -1136,6 +1155,10 @@
     {
       "order": 19,
       "reason": "CAG draft failed the gate twice on 2 Dec (gate 1: 2G section omitted the CBI appeal admitted by the Delhi HC on 22 Mar 2024, and 'governments contest findings' misdescribed a JPC draft; gate 2: coal judgment dates, allocations held illegal 25 Aug 2014 and 214 blocks cancelled 24 Sep 2014). All fixes applied in daily/drafts/cag/; dropped per the gate rule, owner may ask for it to be re-gated."
+    },
+    {
+      "order": 22,
+      "reason": "Consumer complaint draft failed the gate twice on 5 Dec (gate 1: NCH partner-company figure 1,169 credited to a 'December 2025 PIB note' though PIB's release is 30 Jan 2026 and the NCH site now says 2,000+; gate 2: the 2,000+ replacement contradicted by the government's 1,853 in a Lok Sabha reply of Aug 2026). Everything else (2021 pecuniary limits, 2023 fee table G.S.R. 606(E), e-Jagriti since 1 Jan 2025, PIB June 2026 figures, Rutu Mihir Panchal, Avon Elastomers 13 Aug 2026, NCH numbers) verified by both gates; all fixes applied in daily/drafts/consumer-complaint/; dropped per the gate rule, owner may ask for it to be re-gated."
     }
   ],
   "usedNiche": [
@@ -1217,6 +1240,14 @@
     {
       "order": 50,
       "reason": "Model Tenancy Act draft failed the gate twice on 3 Dec (gate 1: left out the Union Territories, Chandigarh's extension of the Assam Tenancy Act, 2021 and J&K's Tenancy Act, 2025 in force since 15 Feb 2026; gate 2: Chandigarh status omitted the Punjab and Haryana High Court order of 29 May 2026 keeping the 6 May 2026 extension notification in abeyance, per Bar & Bench/Tribune 30 May 2026). All state facts (2023 Lok Sabha answer, PRS 2026-27 six-state list, Gujarat Rent Bill status, J&K dates) verified by both gates; all fixes applied in daily/drafts/model-tenancy-act/; dropped per the gate rule, owner may ask for it to be re-gated (check whether the Chandigarh stay has been lifted first)."
+    },
+    {
+      "order": 54,
+      "reason": "Types of dal draft failed the gate twice on 5 Dec (gate 1: Frontiers pigeon-pea study described as 'open pan' (Mattson cooker test), Telugu missing from the masoor omission note; gate 2: Hawkins manual does list black-eyed beans (6/15 min) though the draft said 'not in the manual', and the kidney-bean lectin note lacked when to see a doctor). All IFCT 2017 regional and botanical names, Hawkins times and ICMR-NIN 2024 advice verified by both gates; all fixes applied in daily/drafts/types-of-dal/; dropped per the gate rule, owner may ask for it to be re-gated."
+    },
+    {
+      "order": 55,
+      "reason": "DigiYatra draft failed the gate twice on 5 Dec (gate 1: Mangaluru and Dehradun 2026 launches missing, 'complement' quote misworded and credited to AIR instead of IBNS, 14-day DYCE log missing; gate 2: 'Ministry promoted the family set-up in Sept 2025' unsourced, and the privacy-policy sharing list incomplete (successors/assigns, tech and support partners)). 39-airport count, Lok Sabha Q274 list, privacy-policy retention periods, international e-passport trial verified; all fixes applied in daily/drafts/digiyatra/; dropped per the gate rule, owner may ask for it to be re-gated."
     }
   ],
   "usedOwner": [
@@ -1253,6 +1284,11 @@
       "date": "2026-12-02",
       "order": 5,
       "note": "GEO (owner #5) not drafted again: knowthecompany.com could not be read (WebFetch permission request timed out in the unattended run). Row left open."
+    },
+    {
+      "date": "2026-12-05",
+      "order": 5,
+      "note": "GEO (owner #5) not drafted again: knowthecompany.com could not be read (WebFetch permission request timed out in the unattended run; a search found nothing from the domain). Row left open."
     }
   ]
 }
