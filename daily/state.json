@@ -916,14 +916,14 @@
       "slug": "math-equations",
       "title": "Math Equations: Types, How to Solve Each (Worked Examples) and Where They Come in NCERT",
       "source": "plan #97",
-      "cover": false
+      "cover": true
     },
     {
       "date": "2026-12-05",
       "slug": "what-is-lsd",
       "title": "What Is LSD? Effects, Risks and Why It Is Illegal in India Under the NDPS Act",
       "source": "plan #96",
-      "cover": false
+      "cover": true
     },
     {
       "date": "2026-12-06",
@@ -1141,8 +1141,6 @@
     }
   ],
   "pendingImages": [
-    "math-equations",
-    "what-is-lsd",
     "gratuity-calculation",
     "encumbrance-certificate",
     "epilepsy-symptoms-causes",

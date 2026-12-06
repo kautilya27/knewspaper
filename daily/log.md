@@ -1397,3 +1397,9 @@ Image prompts:
 - How to Get an Encumbrance Certificate Online: State-Wise Portals, Fees and How to Read One: create image for this article topic without any text
 - Epilepsy: Symptoms, Causes, Seizure First Aid and What Indian Readers Should Know: create image for this article topic without any text
 - Emotional Intelligence (EQ): The 3 Models, What Research Says and Where It Shows Up in India: create image for this article topic without any text
+
+### 2026-12-06: covers from the owner for the 5 Dec articles
+The owner sent two images in chat. Converted to WebP (q80, original sizes), saved in `daily/images/`, imported into Wix Media from the repo's raw URL (commit 3f0a546), and set as covers with `set-cover-template.js`:
+- what-is-lsd → c0f544_8c13d6d745564060a776abfefeca2910~mv2.webp (1536×1024; a head silhouette with a swirling psychedelic landscape for a brain, a tie-dye blotter held in tweezers, a plastic bag of blotters, handcuffs, a gavel and scales of justice; no text). Note: it shows blotters, unlike the run's suggestion to leave them out; the handcuffs and gavel keep the legal framing.
+- math-equations → c0f544_d258a174636441b18307bb1454d21d45~mv2.webp (1536×1024; a study desk with an open grid notebook of graphs, a triangle and a circle, a chalkboard flowchart, books, a calculator, compass, protractor and Rubik's cube). Note: the notebook has a garbled formula ("x = √ x / x"); harmless.
+Both set to cover true in `state.published` and removed from `pendingImages`. The pre-rendered pages show these covers after the next rebuild (7 Dec morning run).
