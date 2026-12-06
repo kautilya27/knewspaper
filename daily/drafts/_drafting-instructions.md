@@ -13,7 +13,7 @@ Rules that matter most:
   report "no information gain" with reasons instead of writing.
 - Every important fact is verified against an official or major source on the day and the source is
   named in the text ("according to …"). Never invent numbers, quotes, studies. If unverifiable, leave
-  it out. Dates: today is 29 November 2026 (Sunday).
+  it out. Dates: today is 6 December 2026 (Sunday).
 - Plain friendly Indian English, short paragraphs, ₹ / lakh / crore. No filler intros, no "In
   conclusion", no fake experience ("we tested"), no generic advice, no padding. 1,000–1,500 words
   (900 good words beat padded ones). Don't reuse a template skeleton: structure for this reader.
@@ -36,3 +36,9 @@ Output: write two files in your draft folder:
   and anything you could not verify.
 Check lengths of seoTitle/seoDescription/excerpt with a quick count before finishing.
 Your final message: slug, title, word count, the information gain in 2 lines, and unverified points.
+
+Attribution self-check (most gate failures in past runs were here): before finishing, go through
+every "according to X" / "X says" and every quoted phrase. The cited page must actually say it, in
+substance, and any words in quotation marks must be verbatim from a page you read. Use the latest
+figure (check for a newer one than the first result shows). If you can't confirm an attribution,
+either attribute to the source that does say it or drop the claim. Fewer, solid claims beat many.
