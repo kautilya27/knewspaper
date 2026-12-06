@@ -930,28 +930,28 @@
       "slug": "gratuity-calculation",
       "title": "Gratuity Under the New Labour Codes: Eligibility, Formula and Worked Examples",
       "source": "niche #56",
-      "cover": false
+      "cover": true
     },
     {
       "date": "2026-12-06",
       "slug": "encumbrance-certificate",
       "title": "How to Get an Encumbrance Certificate Online: State-Wise Portals, Fees and How to Read One",
       "source": "niche #57",
-      "cover": false
+      "cover": true
     },
     {
       "date": "2026-12-06",
       "slug": "epilepsy-symptoms-causes",
       "title": "Epilepsy: Symptoms, Causes, Seizure First Aid and What Indian Readers Should Know",
       "source": "plan #100",
-      "cover": false
+      "cover": true
     },
     {
       "date": "2026-12-06",
       "slug": "emotional-intelligence",
       "title": "Emotional Intelligence (EQ): The 3 Models, What Research Says and Where It Shows Up in India",
       "source": "plan #101",
-      "cover": false
+      "cover": true
     }
   ],
   "skippedPlan": [
@@ -1140,12 +1140,7 @@
       "reason": "Novoresume Review: a fair review needs hands-on testing of a paid foreign product (the brief bans fake experience) and adds nothing for Indian readers over Zety/other reviews; no information gain (judged 6 Dec without drafting)"
     }
   ],
-  "pendingImages": [
-    "gratuity-calculation",
-    "encumbrance-certificate",
-    "epilepsy-symptoms-causes",
-    "emotional-intelligence"
-  ],
+  "pendingImages": [],
   "preparedImages": {
     "how to stop procrastinating": {
       "id": "c0f544_54c5cc8fb1e545f9a4c89f8d7a5da9f0~mv2.jpg",
