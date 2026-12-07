@@ -52,7 +52,7 @@ In about half of people, no cause is found. The WHO estimates that about 25% of 
 
 Neurocysticercosis happens when larvae of the pork tapeworm (*Taenia solium*) form cysts in the brain. A common misunderstanding is that you get it by eating pork. According to the [WHO fact sheet on taeniasis and cysticercosis](https://www.who.int/news-room/fact-sheets/detail/taeniasis-cysticercosis), cysticercosis comes from swallowing the tapeworm's eggs through the faecal-oral route, including contaminated food or water. Eating undercooked infected pork gives a person the intestinal tapeworm, and that person can then spread the eggs to others. So vegetarians can get it too.
 
-The WHO estimates that neurocysticercosis accounts for 25% of epilepsy cases in countries where the tapeworm is common, and up to 70% in some communities. The 2015 Indian review estimated that nearly one-third of epilepsy in India is linked to it, though it notes community studies may overestimate this.
+The WHO estimates that neurocysticercosis accounts for about 30% of epilepsy cases in countries where the tapeworm is common, and up to 70% in some communities. The 2015 Indian review estimated that nearly one-third of epilepsy in India is linked to it, though it notes community studies may overestimate this.
 
 The WHO's prevention measures include hygiene and food-safety education, ending open defecation, treating tapeworm carriers and better pig control and meat inspection. At home, that means using a toilet, washing hands with soap after the toilet and before eating, and eating only well-cooked pork.
 

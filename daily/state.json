@@ -54,7 +54,9 @@
     96,
     97,
     100,
-    101
+    101,
+    102,
+    105
   ],
   "published": [
     {
@@ -952,6 +954,27 @@
       "title": "Emotional Intelligence (EQ): The 3 Models, What Research Says and Where It Shows Up in India",
       "source": "plan #101",
       "cover": true
+    },
+    {
+      "date": "2026-12-07",
+      "slug": "odd-numbers",
+      "title": "Odd Numbers: Meaning, 1 to 100 List, Rules, Sum Formula and NCERT Examples",
+      "source": "plan #102",
+      "cover": false
+    },
+    {
+      "date": "2026-12-07",
+      "slug": "cgpa-to-percentage",
+      "title": "CGPA to Percentage: Official Formulas of CBSE, VTU, Anna University, KTU, IISc and NIT Trichy",
+      "source": "niche #58",
+      "cover": false
+    },
+    {
+      "date": "2026-12-07",
+      "slug": "vitamin-b12-deficiency",
+      "title": "Vitamin B12 Deficiency: Symptoms, Causes, Vegetarian Sources and India's Latest Data",
+      "source": "plan #105",
+      "cover": false
     }
   ],
   "skippedPlan": [
@@ -1138,9 +1161,17 @@
     {
       "order": 99,
       "reason": "Novoresume Review: a fair review needs hands-on testing of a paid foreign product (the brief bans fake experience) and adds nothing for Indian readers over Zety/other reviews; no information gain (judged 6 Dec without drafting)"
+    },
+    {
+      "order": 103,
+      "reason": "Sewing on a Button skipped without drafting on 7 Dec: no information gain (a generic hands-on how-to; top results already cover it fully, often with video; no Indian rules, data or institutions to add)."
     }
   ],
-  "pendingImages": [],
+  "pendingImages": [
+    "odd-numbers",
+    "cgpa-to-percentage",
+    "vitamin-b12-deficiency"
+  ],
   "preparedImages": {
     "how to stop procrastinating": {
       "id": "c0f544_54c5cc8fb1e545f9a4c89f8d7a5da9f0~mv2.jpg",
@@ -1198,6 +1229,10 @@
     {
       "order": 23,
       "reason": "Collegium system draft failed the gate twice on 6 Dec (gate 1: unverifiable 'highly partisan, opaque, and arbitrary' quote credited to ThePrint; High Court appointments shown as decided by the five-member collegium instead of the three-member one; gate 2: 2017 resolution quote was SCC Online's wording, not the resolution's; 'no deadline' claim ignored the Supreme Court's 2021 three-to-four-week timeline for reiterated names (PLR Projects v Mahanadi Coalfields); familiarisation finding understated (applied to none of eight CJ appointments of 5 Sep 2026)). All fixes applied in daily/drafts/collegium-system/; dropped per the gate rule, owner may ask for it to be re-gated."
+    },
+    {
+      "order": 24,
+      "reason": "Model Code of Conduct draft failed the gate twice on 7 Dec (gate 1: Section 135C dry-day period stated as polling day plus 48 hours instead of the 48 hours ending with the close of poll; MGNREGA named in the present tense though replaced by the VB-G RAM G Act from 1 Jul 2026; gate 2: CEO Delhi training material quoted as 'not enforceable by law as such' while it says 'not enforceable by law'). History, cVIGIL 2024 figures, 2024 ECI actions, Law Commission Dec 2025 view and civics fairness (no party named) verified by both gates; all fixes applied in daily/drafts/model-code-of-conduct/; dropped per the gate rule, owner may ask for it to be re-gated."
     }
   ],
   "usedNiche": [
@@ -1247,7 +1282,8 @@
     52,
     53,
     56,
-    57
+    57,
+    58
   ],
   "skippedNiche": [
     {
@@ -1289,6 +1325,10 @@
     {
       "order": 55,
       "reason": "DigiYatra draft failed the gate twice on 5 Dec (gate 1: Mangaluru and Dehradun 2026 launches missing, 'complement' quote misworded and credited to AIR instead of IBNS, 14-day DYCE log missing; gate 2: 'Ministry promoted the family set-up in Sept 2025' unsourced, and the privacy-policy sharing list incomplete (successors/assigns, tech and support partners)). 39-airport count, Lok Sabha Q274 list, privacy-policy retention periods, international e-passport trial verified; all fixes applied in daily/drafts/digiyatra/; dropped per the gate rule, owner may ask for it to be re-gated."
+    },
+    {
+      "order": 59,
+      "reason": "IP68 vs IP69 draft failed the gate twice on 7 Dec (gate 1: Samsung Care+ two-claims-a-year limit applied to both plans though the Comprehensive plan allows one; Apple 6 m claim missed that the iPhone SE (2nd/3rd gen) is IP67; gate 2: the corrected Apple list still left out the iPhone Duo). IEC 60529 test conditions, BIS IS/IEC 60529:2001, IP69K figures and all four brands' India warranty quotes verified by both gates; all fixes applied in daily/drafts/ip68-vs-ip69/; dropped per the gate rule, owner may ask for it to be re-gated."
     }
   ],
   "usedOwner": [
