@@ -1435,3 +1435,13 @@ Image prompts:
 - Odd Numbers: Meaning, 1 to 100 List, Rules, Sum Formula and NCERT Examples: create image for this article topic without any text
 - CGPA to Percentage: Official Formulas of CBSE, VTU, Anna University, KTU, IISc and NIT Trichy: create image for this article topic without any text
 - Vitamin B12 Deficiency: Symptoms, Causes, Vegetarian Sources and India's Latest Data: create image for this article topic without any text
+
+### 2026-12-07 (after the morning run): covers from the owner for today's articles
+The owner sent three images in chat. They were converted to WebP (q80, 1536×1024) and saved in `daily/images/`, then imported into Wix Media from the repo's raw URL (commit 98d2fe9) and set as covers (same steps as `set-cover-template.js`):
+- vitamin-b12-deficiency → c0f544_00daa72e286542d1b00e627790b150e3~mv2.webp. The image shows milk, curd, paneer, cheese, a battery-low icon, a head silhouette, red blood cells and a neuron, plus an open capsule spilling red pills, almonds, chickpeas, lentils, seeds and spinach. There is no text.
+  - Note 1: the nuts, pulses and spinach are not B12 sources (the article says B12 isn't in dal, sabzi or fruit).
+  - Note 2: the spilled pills suggest supplements, while the article leaves supplements to the doctor.
+  - Flagged to the owner.
+- cgpa-to-percentage → c0f544_9e843e79b8704275a43a787162681af0~mv2.webp. A laptop shows a grade sheet, an arrow and a % sign, under a graduation cap. Around it are books, a calculator, a notebook and pen, and a university building. No readable text.
+- odd-numbers → c0f544_5642adb53047461083bb30d820fb2cfb~mv2.webp. A desk calendar shows tiles 1–19 (odd numbers only), with dice showing 1, 3 and 5, dot patterns in a notebook, a calculator, pencils and a bar chart on a chalkboard. The numerals fit the topic.
+All three were set to cover true in `state.published` and removed from `pendingImages`. The pre-rendered pages will show the covers after the next rebuild (8 Dec morning run).

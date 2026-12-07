@@ -960,21 +960,21 @@
       "slug": "odd-numbers",
       "title": "Odd Numbers: Meaning, 1 to 100 List, Rules, Sum Formula and NCERT Examples",
       "source": "plan #102",
-      "cover": false
+      "cover": true
     },
     {
       "date": "2026-12-07",
       "slug": "cgpa-to-percentage",
       "title": "CGPA to Percentage: Official Formulas of CBSE, VTU, Anna University, KTU, IISc and NIT Trichy",
       "source": "niche #58",
-      "cover": false
+      "cover": true
     },
     {
       "date": "2026-12-07",
       "slug": "vitamin-b12-deficiency",
       "title": "Vitamin B12 Deficiency: Symptoms, Causes, Vegetarian Sources and India's Latest Data",
       "source": "plan #105",
-      "cover": false
+      "cover": true
     }
   ],
   "skippedPlan": [
@@ -1167,11 +1167,7 @@
       "reason": "Sewing on a Button skipped without drafting on 7 Dec: no information gain (a generic hands-on how-to; top results already cover it fully, often with video; no Indian rules, data or institutions to add)."
     }
   ],
-  "pendingImages": [
-    "odd-numbers",
-    "cgpa-to-percentage",
-    "vitamin-b12-deficiency"
-  ],
+  "pendingImages": [],
   "preparedImages": {
     "how to stop procrastinating": {
       "id": "c0f544_54c5cc8fb1e545f9a4c89f8d7a5da9f0~mv2.jpg",
