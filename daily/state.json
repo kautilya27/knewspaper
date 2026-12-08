@@ -56,7 +56,9 @@
     100,
     101,
     102,
-    105
+    105,
+    106,
+    107
   ],
   "published": [
     {
@@ -975,6 +977,34 @@
       "title": "Vitamin B12 Deficiency: Symptoms, Causes, Vegetarian Sources and India's Latest Data",
       "source": "plan #105",
       "cover": true
+    },
+    {
+      "date": "2026-12-08",
+      "slug": "is-moonlighting-legal-in-india",
+      "title": "Is Moonlighting Legal in India? Side Jobs, Contracts and How Employers Find Out",
+      "source": "niche #60",
+      "cover": false
+    },
+    {
+      "date": "2026-12-08",
+      "slug": "ltcg-tax-on-shares",
+      "title": "Capital Gains Tax on Shares and Equity Mutual Funds: Rates, ₹1.25 Lakh Exemption and Worked Examples",
+      "source": "niche #61",
+      "cover": false
+    },
+    {
+      "date": "2026-12-08",
+      "slug": "what-is-ecstasy",
+      "title": "What Is Ecstasy (MDMA)? Effects, Real Risks and the Law in India Under the NDPS Act",
+      "source": "plan #106",
+      "cover": false
+    },
+    {
+      "date": "2026-12-08",
+      "slug": "circumference-of-a-circle",
+      "title": "Circumference of a Circle: Formula, Reverse Sums, Arc Length and the Running Track Puzzle",
+      "source": "plan #107",
+      "cover": false
     }
   ],
   "skippedPlan": [
@@ -1165,9 +1195,18 @@
     {
       "order": 103,
       "reason": "Sewing on a Button skipped without drafting on 7 Dec: no information gain (a generic hands-on how-to; top results already cover it fully, often with video; no Indian rules, data or institutions to add)."
+    },
+    {
+      "order": 104,
+      "reason": "Strengths in Resumes skipped without drafting on 8 Dec: no information gain (generic resume advice already covered by the site's swot-analysis, interview-questions-and-answers, resume-action-verbs, hobbies-and-interests-for-resume and how-to-make-a-resume articles; no Indian rules, data or institutions to add)."
     }
   ],
-  "pendingImages": [],
+  "pendingImages": [
+    "is-moonlighting-legal-in-india",
+    "ltcg-tax-on-shares",
+    "what-is-ecstasy",
+    "circumference-of-a-circle"
+  ],
   "preparedImages": {
     "how to stop procrastinating": {
       "id": "c0f544_54c5cc8fb1e545f9a4c89f8d7a5da9f0~mv2.jpg",
@@ -1229,6 +1268,10 @@
     {
       "order": 24,
       "reason": "Model Code of Conduct draft failed the gate twice on 7 Dec (gate 1: Section 135C dry-day period stated as polling day plus 48 hours instead of the 48 hours ending with the close of poll; MGNREGA named in the present tense though replaced by the VB-G RAM G Act from 1 Jul 2026; gate 2: CEO Delhi training material quoted as 'not enforceable by law as such' while it says 'not enforceable by law'). History, cVIGIL 2024 figures, 2024 ECI actions, Law Commission Dec 2025 view and civics fairness (no party named) verified by both gates; all fixes applied in daily/drafts/model-code-of-conduct/; dropped per the gate rule, owner may ask for it to be re-gated."
+    },
+    {
+      "order": 25,
+      "reason": "Lokpal draft failed the gate twice on 8 Dec (gate 1: ThePrint's 34 investigations / 7 sanctions were the Lokpal website's own figures, not from ThePrint's 620-order analysis, and not 'CBI investigations'; gate 2: complaint table credited to 'PTI and The Pioneer' though PTI's copy gives 16 (not 161) disposed of in 2023-24; The Pioneer alone supports the table). Everything else (Act sections 3, 4, 14, 20, 46, 53, 63; 2020 complaint rules; FAQ filing steps; June 2025 circular; HC judges stay Feb 2025; inquiry/prosecution wing dates; Lok Sabha figures of 25 Mar 2026; The Wire annual-report point; civics fairness, no party named) verified by both gates; all fixes applied in daily/drafts/lokpal/; dropped per the gate rule, owner may ask for it to be re-gated."
     }
   ],
   "usedNiche": [
@@ -1279,7 +1322,9 @@
     53,
     56,
     57,
-    58
+    58,
+    60,
+    61
   ],
   "skippedNiche": [
     {

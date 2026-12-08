@@ -1,0 +1,31 @@
+# Notes: what-is-ecstasy (plan #106)
+
+Safety check: health-and-law explainer. No dosing, no sourcing, no "safer use" instructions (FRANK's and Healthdirect's harm-reduction tips on pill fractions and water quantities were deliberately NOT used). Includes emergency signs, 112/108, and Indian helplines. MDMA therapy described factually with no endorsement.
+
+## Sources for key facts
+- Synthetic, stimulant-like, some consider psychedelic; enhances release/blocks reuptake of serotonin, dopamine, norepinephrine; onset ~45 min, average 3 h; jaw clenching, nausea, vomiting, restless legs; "dangerously steep rise in body temperature, called hyperpyrexia"; deaths rare; adulterants ketamine, amphetamine, synthetic cathinones, MDA, methamphetamine; "potentially addictive"; FDA has not approved MDMA; always under medical supervision in research: NIDA, https://nida.nih.gov/research-topics/mdma-ecstasy-molly (stored copy 27 Nov 2026)
+- Sodium imbalance -> kidney failure; one modest dose reduces heart pumping efficiency in regular users; week after use: depression, impaired attention and memory: NIDA research report, https://www.drugabuse.gov/publications/mdma-ecstasy-abuse/what-are-effects-mdma
+- Temp above 40°C "strongest predictor of mortality"; hyperthermia and rhabdomyolysis; SIADH; cerebral oedema among life-threatening toxicities; paranoid psychosis in some long-term users; cognitive decline with repeated frequent use; dependence "similar to amphetamines": MSD Manual Professional (updated Jun 2026), https://www.msdmanuals.com/professional/special-subjects/recreational-drugs-and-intoxicants/methylenedioxymethamphetamine-mdma
+- Names (E, MD, Mandy, Molly, XTC), powder same drug; high 2–4 h, racing heart/insomnia continue after; comedown several days; overheating; too much water upsets salt balance; anxiety, panic, paranoia, psychosis; long-term memory problems, depression, anxiety; PMMA quote "a stimulant that can cause serious illness and, in some cases, death"; urine 1–4 days; tolerance, psychological dependence: FRANK, https://talktofrank.com/drug/ecstasy
+- SSRIs increase serotonin syndrome risk; MAOIs "greatly increases"; MAOIs last up to two weeks; symptoms list: Alcohol and Drug Foundation (Australia), https://adf.org.au/insights/mix-antidepressants-aod/
+- Emergency signs (fast heart, very high temperature, agitation, confusion, convulsions, chest pain): Healthdirect, https://www.healthdirect.gov.au/mdma-ecstasy
+- MDMA small 0.5 g / commercial 10 g: commercial 10 g confirmed in Karnataka HC, Ashley Braison D'Souza v State of Karnataka (21 Mar 2013, Item No. 134), https://future.indiankanoon.org/doc/60856326/ and Calcutta HC, Court on its own motion v Soumik Mukherjee (26 Mar 2019), https://future.indiankanoon.org/doc/41409733/ ; small 0.5 g and commercial 10 g together from SupremeToday report of Kerala HC bail order (Jabir Abdul Khader, July 2025), https://supremetoday.ai/rigour-of-s-37-ndps-act-not-applicable-for-intermediate-quantity-of-contraband-kerala-high-court-grants-bail-INDKER00000378563 ; also forensicfield.blog table. Notification itself (narcoticsindia.nic.in/legislation/ndps-amendment-2001.pdf) could NOT be fetched (permission timeout).
+- Kerala HC, Amal v State of Kerala (21 Jun 2024) cites S.O. 1055(E) dated 19.10.2001 "as amended", serial no. 159 for MDMA: https://livelaw.in/pdf_upload/amal-bail-order-545844.pdf (serial number differs from Karnataka HC's "Item 134", so the article gives no serial number)
+- LSD 0.002/0.1 g, heroin 5/250 g; Section 22 penalties (2014 amendment); Section 27; Section 64A; Hira Singh (22 Apr 2020): from the what-is-lsd notes (verified 5 Dec 2026: lawx.in, dor.gov.in, NCB notification copy)
+- NCB press release 8 Mar 2026: 160 MDMA (ecstasy) pills weighing 77.517 g, plus 3.6 kg liquid MDMA, darknet network: https://narcoticsindia.nic.in/pressrelease/08_03_2026_team_kalki.pdf
+- Magnitude of Substance Use in India (NDDTC AIIMS for MoSJE), ATS current use 0.18%: PIB 18 Feb 2019, https://pib.gov.in/PressReleasePage.aspx?PRID=1565001
+- FDA CRL 9 Aug 2024, advisory committee 9–2 against, additional phase 3 requested: Psychiatric Times, https://psychiatrictimes.com/view/fda-issues-crl-to-lykos-for-mdma-assisted-therapy
+- Resilient Pharmaceuticals (formerly MAPS PBC/Lykos) resubmitted NDA without new phase 3: HCPLive, 10 Aug 2026, https://www.hcplive.com/view/mdma-assisted-therapy-nda-resubmitted-fda-ptsd ; no FDA decision found in a Dec 2026 search
+- MANAS 1933: NCB 24x7 toll-free helpline to report trafficking and seek de-addiction/counselling support: https://dic.gov.in/projects/manas-helpline-1933/
+- 14446 and 14416: from what-is-lsd notes (PIB 2 Apr 2025; DGHS NMHP page), verified 5 Dec 2026
+
+## Information gain vs top results
+Top results (WebMD, DEA, Drugs.com, KidsHealth, Britannica, Wikipedia) are US-centric. None gives: Indian NDPS quantity limits for MDMA with comparison to LSD/heroin, what the Hira Singh mixture rule means for pill weight (with NCB's real seizure data), Section 22 penalty bands after 2014, Section 27/64A, Indian prevalence data (NDDTC 2019), Indian helplines (14446, 14416, 1933) and 112/108, the up-to-date FDA status (2024 rejection and Aug 2026 resubmission), or a clear explanation of why too much water is as dangerous as overheating.
+
+## Not verified / judgement calls
+- The MDMA 0.5 g small-quantity figure was not read from the notification itself (fetch blocked); it comes from a legal-news report of a Kerala HC order and a forensic blog. The 10 g commercial figure is confirmed in two HC judgments.
+- "About half a gram each... a single pill can sit near the small-quantity line, and a couple of dozen can cross the commercial one": arithmetic from NCB's figures (77.517 g / 160 = 0.48 g), plus the inference that Hira Singh's mixture rule applies to tablets. Pill weights vary.
+- Whether MDMA is "specified" under Section 27(a) vs 27(b): not verified, so only "jail, a fine or both".
+- UN 1971 Convention listing and 108 ambulance number: general knowledge, not fetched today.
+- Neurotransmitter-to-effect mapping (serotonin -> closeness, dopamine -> euphoria, noradrenaline -> heart rate/BP) is a simplified mainstream explanation, not quoted from one source.
+- FDA decision on the 2026 resubmission: none found as of 8 Dec 2026.
