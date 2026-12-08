@@ -983,28 +983,28 @@
       "slug": "is-moonlighting-legal-in-india",
       "title": "Is Moonlighting Legal in India? Side Jobs, Contracts and How Employers Find Out",
       "source": "niche #60",
-      "cover": false
+      "cover": true
     },
     {
       "date": "2026-12-08",
       "slug": "ltcg-tax-on-shares",
       "title": "Capital Gains Tax on Shares and Equity Mutual Funds: Rates, ₹1.25 Lakh Exemption and Worked Examples",
       "source": "niche #61",
-      "cover": false
+      "cover": true
     },
     {
       "date": "2026-12-08",
       "slug": "what-is-ecstasy",
       "title": "What Is Ecstasy (MDMA)? Effects, Real Risks and the Law in India Under the NDPS Act",
       "source": "plan #106",
-      "cover": false
+      "cover": true
     },
     {
       "date": "2026-12-08",
       "slug": "circumference-of-a-circle",
       "title": "Circumference of a Circle: Formula, Reverse Sums, Arc Length and the Running Track Puzzle",
       "source": "plan #107",
-      "cover": false
+      "cover": true
     }
   ],
   "skippedPlan": [
@@ -1201,12 +1201,7 @@
       "reason": "Strengths in Resumes skipped without drafting on 8 Dec: no information gain (generic resume advice already covered by the site's swot-analysis, interview-questions-and-answers, resume-action-verbs, hobbies-and-interests-for-resume and how-to-make-a-resume articles; no Indian rules, data or institutions to add)."
     }
   ],
-  "pendingImages": [
-    "is-moonlighting-legal-in-india",
-    "ltcg-tax-on-shares",
-    "what-is-ecstasy",
-    "circumference-of-a-circle"
-  ],
+  "pendingImages": [],
   "preparedImages": {
     "how to stop procrastinating": {
       "id": "c0f544_54c5cc8fb1e545f9a4c89f8d7a5da9f0~mv2.jpg",
