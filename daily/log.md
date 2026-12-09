@@ -1497,3 +1497,9 @@ Day total before this run: 0. **2 published** (day total 2). The Chrome/ChatGPT 
 Image prompts:
 - Low Blood Pressure Symptoms: Causes, Shock Signs and What to Do When You Feel Faint: create image for this article topic without any text
 - Trigonometry Formulas: Class 10 and 11 List by NCERT Chapter, Worked Examples and Common Mistakes: create image for this article topic without any text
+
+### 2026-12-09 (after the morning run): covers from the owner for today's articles
+The owner sent two images in chat. They were converted to WebP (q80, 1536×1024), saved in `daily/images/`, imported into Wix Media from the repo's raw URL (commit 3495c58) and set as covers (same steps as `set-cover-template.js`):
+- trigonometry-formulas → c0f544_c76b5f62251544bf9112b3d58b9f645c~mv2.webp. A study desk with a grid notebook showing a right triangle with its angle marked and a unit circle with a shaded angle, plus a calculator, protractor, set square, compass, books and a pen stand. No readable text (calculator keys and ruler marks only). Fits the article.
+- low-blood-pressure → c0f544_f61bbcc983744aba99591d4eac4a897a~mv2.webp. A dizzy young man (a glowing "dizzy" swirl over his head) with a BP cuff on his arm and a home BP monitor in front of him, a woman steadying his shoulder, and coconut water, nimbu-pani, a glass of water, a small bowl of salt and a fruit bowl on the table. No text. Note: the salt bowl and drinks read as home remedies; the article says extra salt only on a doctor's advice and recommends WHO-formula ORS for dehydration. Flagged to the owner.
+Both were set to cover true in `state.published` and removed from `pendingImages`. The pre-rendered pages will show the covers after the next rebuild (10 Dec morning run).

@@ -1013,14 +1013,14 @@
       "slug": "low-blood-pressure",
       "title": "Low Blood Pressure Symptoms: Causes, Shock Signs and What to Do When You Feel Faint",
       "source": "plan #110",
-      "cover": false
+      "cover": true
     },
     {
       "date": "2026-12-09",
       "slug": "trigonometry-formulas",
       "title": "Trigonometry Formulas: Class 10 and 11 List by NCERT Chapter, Worked Examples and Common Mistakes",
       "source": "plan #112",
-      "cover": false
+      "cover": true
     }
   ],
   "skippedPlan": [
@@ -1229,10 +1229,7 @@
       "reason": "Depression SSRIs skipped without drafting on 9 Dec: a prescription-medicine topic (choice, side effects, starting/stopping) that needs a medical professional's judgement to write safely; the brief bans treatment and dosage content."
     }
   ],
-  "pendingImages": [
-    "low-blood-pressure",
-    "trigonometry-formulas"
-  ],
+  "pendingImages": [],
   "preparedImages": {
     "how to stop procrastinating": {
       "id": "c0f544_54c5cc8fb1e545f9a4c89f8d7a5da9f0~mv2.jpg",
