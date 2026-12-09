@@ -58,7 +58,9 @@
     102,
     105,
     106,
-    107
+    107,
+    110,
+    112
   ],
   "published": [
     {
@@ -1005,6 +1007,20 @@
       "title": "Circumference of a Circle: Formula, Reverse Sums, Arc Length and the Running Track Puzzle",
       "source": "plan #107",
       "cover": true
+    },
+    {
+      "date": "2026-12-09",
+      "slug": "low-blood-pressure",
+      "title": "Low Blood Pressure Symptoms: Causes, Shock Signs and What to Do When You Feel Faint",
+      "source": "plan #110",
+      "cover": false
+    },
+    {
+      "date": "2026-12-09",
+      "slug": "trigonometry-formulas",
+      "title": "Trigonometry Formulas: Class 10 and 11 List by NCERT Chapter, Worked Examples and Common Mistakes",
+      "source": "plan #112",
+      "cover": false
     }
   ],
   "skippedPlan": [
@@ -1199,9 +1215,24 @@
     {
       "order": 104,
       "reason": "Strengths in Resumes skipped without drafting on 8 Dec: no information gain (generic resume advice already covered by the site's swot-analysis, interview-questions-and-answers, resume-action-verbs, hobbies-and-interests-for-resume and how-to-make-a-resume articles; no Indian rules, data or institutions to add)."
+    },
+    {
+      "order": 108,
+      "reason": "Best Selling (books) skipped without drafting on 9 Dec: no information gain (a generic all-time bestseller list; nothing Indian, official or verifiable to add over James Clear/Wikipedia lists)."
+    },
+    {
+      "order": 109,
+      "reason": "Resume Headline skipped without drafting on 9 Dec: no information gain and overlaps the site's resume articles (how-to-make-a-resume, resume-action-verbs, hobbies-and-interests-for-resume, teacher-resume); same reasoning as #104."
+    },
+    {
+      "order": 111,
+      "reason": "Depression SSRIs skipped without drafting on 9 Dec: a prescription-medicine topic (choice, side effects, starting/stopping) that needs a medical professional's judgement to write safely; the brief bans treatment and dosage content."
     }
   ],
-  "pendingImages": [],
+  "pendingImages": [
+    "low-blood-pressure",
+    "trigonometry-formulas"
+  ],
   "preparedImages": {
     "how to stop procrastinating": {
       "id": "c0f544_54c5cc8fb1e545f9a4c89f8d7a5da9f0~mv2.jpg",
@@ -1267,6 +1298,10 @@
     {
       "order": 25,
       "reason": "Lokpal draft failed the gate twice on 8 Dec (gate 1: ThePrint's 34 investigations / 7 sanctions were the Lokpal website's own figures, not from ThePrint's 620-order analysis, and not 'CBI investigations'; gate 2: complaint table credited to 'PTI and The Pioneer' though PTI's copy gives 16 (not 161) disposed of in 2023-24; The Pioneer alone supports the table). Everything else (Act sections 3, 4, 14, 20, 46, 53, 63; 2020 complaint rules; FAQ filing steps; June 2025 circular; HC judges stay Feb 2025; inquiry/prosecution wing dates; Lok Sabha figures of 25 Mar 2026; The Wire annual-report point; civics fairness, no party named) verified by both gates; all fixes applied in daily/drafts/lokpal/; dropped per the gate rule, owner may ask for it to be re-gated."
+    },
+    {
+      "order": 26,
+      "reason": "Census draft failed the gate twice on 9 Dec (gate 1: delimitation and women's reservation bullets out of date after the 132nd Amendment and Delimitation (Second) Bill passed on 1 and 3 Dec 2026; critics' demand misstated; gate 2: 'originally February 2027 everywhere' wrong (snow-bound areas always Sept 2026), snow-bound revisional round 1-5 Oct missing, Manipur quote is 'till further declaration' not 'till further orders', critics' paragraph merged the LoPs' letter with a later spokesperson demand, ratification status stale (five states ratified 7 Dec)). Census Act sections, schedule table, 16th FC weights, ₹11,718.24 cr, 33/40 questions and no-party fairness verified by both gates; all fixes applied in daily/drafts/census/; dropped per the gate rule, owner may ask for it to be re-gated."
     }
   ],
   "usedNiche": [
@@ -1365,6 +1400,14 @@
     {
       "order": 59,
       "reason": "IP68 vs IP69 draft failed the gate twice on 7 Dec (gate 1: Samsung Care+ two-claims-a-year limit applied to both plans though the Comprehensive plan allows one; Apple 6 m claim missed that the iPhone SE (2nd/3rd gen) is IP67; gate 2: the corrected Apple list still left out the iPhone Duo). IEC 60529 test conditions, BIS IS/IEC 60529:2001, IP69K figures and all four brands' India warranty quotes verified by both gates; all fixes applied in daily/drafts/ip68-vs-ip69/; dropped per the gate rule, owner may ask for it to be re-gated."
+    },
+    {
+      "order": 62,
+      "reason": "Bengaluru e-Khata draft failed the gate twice on 9 Dec (gate 1: uptake figure 'fewer than 7,000 in about six months' unverified/conflicting, 2% window end date and post-window status unclear, missing the WhatsApp e-Khata PDF drive of 27 Nov 2026 and the portal address; gate 2: 'B-Khata is not eligible for bank loans' presented as Deccan Herald's words, while DH says most banks refuse loans). GBA takeover, e-Aasthi 2.0, fee timeline (5% / 2% to 23 Aug 2026), statewide 9 Sep order, Janasevaka charges and the worked example verified by both gates; all fixes applied in daily/drafts/e-khata/; dropped per the gate rule, owner may ask for it to be re-gated."
+    },
+    {
+      "order": 63,
+      "reason": "NSP scholarship draft failed the gate twice on 9 Dec (gate 1: NMMSS extended three times not twice, AICTE Swanath eligibility incomplete, CSC services list overstated; gate 2: CSSS renewal described as 'a new application every year' and the table's 31 Dec date not separated from renewals, which closed 31 Oct 2026). All 31 schemes' portal deadlines, income limits and amounts, OTR/face-auth steps, error 904 and defective-vs-rejected verified by both gates; all fixes applied in daily/drafts/nsp-scholarship/; dropped per the gate rule, owner may ask for it to be re-gated."
     }
   ],
   "usedOwner": [
@@ -1411,6 +1454,11 @@
       "date": "2026-12-06",
       "order": 5,
       "note": "GEO (owner #5) not drafted again: knowthecompany.com could not be read (WebFetch permission request timed out in the unattended run). Row left open."
+    },
+    {
+      "date": "2026-12-09",
+      "order": 5,
+      "note": "GEO (owner #5) not drafted again: knowthecompany.com could not be read (WebFetch permission request timed out in the unattended run; a search found nothing from the domain). Row left open."
     }
   ]
 }
