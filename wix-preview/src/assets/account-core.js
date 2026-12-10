@@ -1,6 +1,6 @@
 // The writer's account: log in, sign up, Google sign-in, article credits and the
 // writer's articles. Shared by My account (my-account.html, assets/account.js) and
-// Submit your article (submit-article.html, assets/write.js). Each page has the same
+// Write for us (write-for-us.html, assets/write.js). Each page has the same
 // account box ([data-account]); My account also has the article list ([data-my-articles]).
 import { subscribeMember, getMemberState, login, register, verifyEmail, logout, refreshMember } from "/js/wix/member-store.js";
 import { wixRequest, mintTokens, setTokens } from "/js/wix/client.js";
@@ -26,7 +26,7 @@ export const onAccount = (fn) => { listeners.add(fn); };
 const emit = () => listeners.forEach((fn) => fn(account));
 const reset = () => Object.assign(account, { loaded: false, credits: 0, total: 0, validUntil: "", submissions: [], error: false });
 
-let opts = { page: "/my-account.html", plansHref: "/submit-article.html#plans", defaultPlan: () => "single" };
+let opts = { page: "/my-account.html", plansHref: "/write-for-us.html#plans", defaultPlan: () => "single" };
 
 async function loadAccount() {
   const creditsEl = $("[data-credits]");
@@ -79,14 +79,14 @@ function renderList() {
   if (!listEl) return;
   if (!getMemberState().loggedIn) { listEl.innerHTML = `<p class="wfu-muted">Log in to see the articles you've submitted.</p>`; return; }
   const subs = account.submissions;
-  if (!subs.length) { listEl.innerHTML = `<p class="wfu-muted">You haven't submitted an article yet. <a href="/submit-article.html#submit">Submit your first article</a>.</p>`; return; }
+  if (!subs.length) { listEl.innerHTML = `<p class="wfu-muted">You haven't submitted an article yet. <a href="/write-for-us.html#submit">Submit your first article</a>.</p>`; return; }
   listEl.innerHTML = `<ul class="wfu-list">${subs.map((x) => {
     const [label, hint] = STATUS[x.status] || [x.status || "Submitted", ""];
     const plan = PLANS[planKeyById[x.planId]];
     const actions = [
       x.status === "live" && x.postUrl ? `<a class="btn btn--quiet" href="${esc(x.postUrl)}">View article</a>` : "",
       x.status === "awaiting_payment" && plan ? `<button type="button" class="btn" data-buy="${esc(planKeyById[x.planId])}" data-title="${esc(x.title || "")}">Buy this plan (${inr(plan.price)})</button>` : "",
-      x.status === "needs_changes" ? `<a class="btn btn--quiet" href="/submit-article.html?fix=${encodeURIComponent(x.id)}#submit">Fix and submit again</a>` : "",
+      x.status === "needs_changes" ? `<a class="btn btn--quiet" href="/write-for-us.html?fix=${encodeURIComponent(x.id)}#submit">Fix and submit again</a>` : "",
     ].join("");
     return `<li class="wfu-item" data-status="${esc(x.status)}">
       <div class="wfu-item__head"><strong>${esc(x.title || "Untitled")}</strong><span class="wfu-badge2">${esc(label)}</span></div>

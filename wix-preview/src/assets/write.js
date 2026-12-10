@@ -1,5 +1,5 @@
-// Submit your article (submit-article.html): the plans, the account box and the
-// article form. Plans are bought by email and paid manually; the owner then adds
+// Write for us (write-for-us.html): the guidelines, the plans, the account box and
+// the article form (the old Submit your article page was merged into it on 10 Dec 2026). Plans are bought by email and paid manually; the owner then adds
 // the plan to the writer's account in Wix Pricing Plans (an offline order), which
 // gives the article credits. The article is saved to the GuestSubmissions
 // collection as the logged-in member, and the GitHub publisher
@@ -13,7 +13,7 @@ import { RULES, slugify, isValidSlug, countWords, parseLink, checkSubmission, li
 import { initAccount, account, onAccount, accountEmail, reloadAccount, COLLECTION } from "/assets/account-core.js";
 
 const SITE = "https://www.knewspaper.in";
-const PAGE = "/submit-article.html";
+const PAGE = "/write-for-us.html";
 const DRAFT_KEY = "knews.wfu.draft";
 
 const $ = (s, el = document) => el.querySelector(s);

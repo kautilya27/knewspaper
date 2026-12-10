@@ -9,6 +9,6 @@ document.addEventListener("click", (e) => {
   if (!b) return;
   e.preventDefault();
   const key = b.dataset.pick || b.dataset.plan || "m5";
-  if (key === "single" && b.dataset.pick) location.assign("/submit-article.html?plan=single#submit");
+  if (key === "single" && b.dataset.pick) location.assign("/write-for-us.html?plan=single#submit");
   else showBuy(key);
 });

@@ -46,23 +46,12 @@ async () => {
     changed.add(e.path);
   }
 
-  // Write for us (guidelines and plans) and Submit your article (account, form,
-  // the writer's articles) are two pages built in the live Write for us shell.
-  if (given["prerender/wfu-main.html"] && given["prerender/submit-main.html"]) {
+  // Write for us: guidelines, plans, the account box and the article form on one page
+  // (the Submit your article page was merged into it on 10 Dec 2026, owner's request).
+  if (given["prerender/wfu-main.html"]) {
     const base = text["write-for-us.html"];
     const withMain = (h, main) => h.replace(/(<main id="main" tabindex="-1">)[\s\S]*?(<\/main>)/, (_, a, b) => a + main + b);
-    let sub = withMain(base, given["prerender/submit-main.html"])
-      .replace(/<title>[^<]*<\/title>/, "<title>Submit your article | Knewspaper</title>")
-      .replace(/<meta name="description" content="[^"]*">/, '<meta name="description" content="Log in and submit your guest post to Knewspaper: title, URL slug, meta tags and featured image.">')
-      .replace(/<meta property="og:title" content="[^"]*">/, '<meta property="og:title" content="Submit your article | Knewspaper">')
-      .replace(/<meta property="og:url" content="[^"]*">/, '<meta property="og:url" content="https://www.knewspaper.in/submit-article">')
-      .replace(/<meta property="og:description" content="[^"]*">/, '<meta property="og:description" content="Log in and submit your guest post to Knewspaper.">')
-      .replace(/<meta name="robots"[^>]*>/g, "").replace(/<link rel="canonical"[^>]*>/g, "")
-      .replace(/<script type="application\/ld\+json" id="ld-wfu">[\s\S]*?<\/script>/g, "")
-      .replace("</head>", '<meta name="robots" content="noindex, follow"><link rel="canonical" href="https://www.knewspaper.in/submit-article"></head>');
-    text["submit-article.html"] = sub.replace(/src="\/assets\/wfu\.bundle\.js/, 'src="/assets/write.bundle.js');
-    text["write-for-us.html"] = withMain(base, given["prerender/wfu-main.html"]).replace(/src="\/assets\/write\.bundle\.js/, 'src="/assets/wfu.bundle.js');
-    changed.add("submit-article.html");
+    text["write-for-us.html"] = withMain(base, given["prerender/wfu-main.html"]).replace(/src="\/assets\/wfu\.bundle\.js/, 'src="/assets/write.bundle.js');
     changed.add("write-for-us.html");
     // Write for us: title, description, canonical and structured data (FAQ from the page's own FAQ section).
     const faqHtml = (given["prerender/wfu-main.html"].match(/<h2>Frequently asked questions<\/h2>([\s\S]*?)<\/div>/) || [, ""])[1];
@@ -97,19 +86,22 @@ async () => {
       changed.add("my-account.html");
     }
   }
-  // Prices are only on the Submit your article page; the account page is My account.
+  // Prices and plans are on the Write for us page; the account page is My account.
   for (const p of ["terms.html", "refund-policy.html"]) if (text[p]) {
     const h = text[p]
-      .replace(/<p>We sell the right to publish guest articles on Knewspaper through these plans, priced in Indian rupees \(INR\):<\/p>\s*<ul>[\s\S]*?<\/ul>/, '<p>We sell the right to publish guest articles on Knewspaper through plans: a single guest post, or a one-year membership for several articles. Current prices, in Indian rupees (INR), are shown on the <a href="/submit-article">Submit your article</a> page before you buy.</p>')
-      .replace("The price shown on the Write for us page is the amount charged.", "The price shown on the Submit your article page is the amount charged.")
+      .replace(/<p>We sell the right to publish guest articles on Knewspaper through these plans, priced in Indian rupees \(INR\):<\/p>\s*<ul>[\s\S]*?<\/ul>/, '<p>We sell the right to publish guest articles on Knewspaper through plans: a single guest post, or a one-year membership for several articles. Current prices, in Indian rupees (INR), are shown on the <a href="/write-for-us#plans">Write for us</a> page before you buy.</p>')
+      .replace('are shown on the <a href="/submit-article">Submit your article</a> page before you buy.', 'are shown on the <a href="/write-for-us#plans">Write for us</a> page before you buy.')
+      .replace("The price shown on the Submit your article page is the amount charged.", "The price shown on the Write for us page is the amount charged.")
       .replace('no plan shows in your account on the <a href="/write-for-us">Write for us</a> page', 'no plan shows on your <a href="/my-account">My account</a> page');
     if (h !== text[p]) { text[p] = h; changed.add(p); }
   }
-  // The header "Log in" / "My account" link goes to the Submit your article page.
+  // Old account addresses go to My account; the removed Submit your article page's links go to Write for us.
   for (const p of Object.keys(text)) if (/^[^/]+\.html$/.test(p)) {
     const h = text[p].replace(/\/write-for-us(?:\.html)?#(account|my-articles)/g, "/my-account").replace(/\/submit-article(?:\.html)?#my-articles/g, "/my-account")
-      // Header: "Submit article" in place of "Write for us" (the footer keeps Write for us).
-      .replace(/(<nav class="utility"[^>]*>[\s\S]*?)<a href="\/write-for-us(?:\.html)?">Write for us<\/a>/, '$1<a href="/submit-article">Submit article</a>')
+      .replace(/(href="(?:https:\/\/www\.knewspaper\.in)?)\/submit-article(?:\.html)?(?=[#?"])/g, "$1/write-for-us")
+      // Footer: one "Write for us" link, after Editorial team.
+      .replace(/(?:<li><a href="\/write-for-us(?:\.html)?">(?:Submit article|Submit your article|Write for us)<\/a><\/li>)+/g, "")
+      .replace(/(<li><a href="\/editorial-team\.html">Editorial team<\/a><\/li>)/, '$1<li><a href="/write-for-us">Write for us</a></li>')
       // Footer: no "Popular reads" column; three columns instead of four.
       .replace(/<nav aria-label="Popular articles">[\s\S]*?<\/nav>/, "")
       // The header links (prerender/header-nav.html): About us, Contact us, Log in, and a Submit article button at the right.
@@ -632,7 +624,7 @@ async () => {
 
   // ---------------------------------------------------------------- upload
   // Pages of articles that are no longer published are removed.
-  const del = listing.filter((p) => p === "post/zz-test3" || (MODE === "all" && /^post\/.+\.html$/.test(p) && !out[p]));
+  const del = listing.filter((p) => p === "post/zz-test3" || p === "submit-article.html" || (MODE === "all" && /^post\/.+\.html$/.test(p) && !out[p]));
   // Pages of older articles that dropped out of the newest KEEP are expected; refuse only if many pages of unknown articles would go.
   const gone = del.filter((p) => !slugs.has(p.replace(/^post\//, "").replace(/\.html$/, "")));
   if (gone.length > 10) throw Error(`refusing to delete ${gone.length} pages of unknown articles; check the posts query`);
@@ -659,9 +651,15 @@ async () => {
       const r = await wix.request({ method: "POST", url: API + "/seo-redirects-service/v1/bulk/redirects/create", body: { redirects: [{ from: "/my-account", to: "/my-account.html" }] } });
       report.accountRedirect = r.bulkActionMetadata;
     }
-    if (!have.has("/submit-article")) {
-      const r = await wix.request({ method: "POST", url: API + "/seo-redirects-service/v1/bulk/redirects/create", body: { redirects: [{ from: "/submit-article", to: "/submit-article.html" }] } });
-      report.submitRedirect = r.bulkActionMetadata;
+    // The Submit your article page was merged into Write for us (10 Dec 2026).
+    {
+      const old = all.filter((r) => (r.from === "/submit-article" || r.from === "/submit-article.html") && r.to !== "/write-for-us.html");
+      if (old.length) await wix.request({ method: "POST", url: API + "/seo-redirects-service/v1/bulk/redirects/delete", body: { redirectIds: old.map((r) => r.id) } });
+      const need = ["/submit-article", "/submit-article.html"].filter((f) => old.some((r) => r.from === f) || !have.has(f));
+      if (need.length) {
+        const r = await wix.request({ method: "POST", url: API + "/seo-redirects-service/v1/bulk/redirects/create", body: { redirects: need.map((from) => ({ from, to: "/write-for-us.html" })) } });
+        report.submitRedirect = r.bulkActionMetadata;
+      }
     }
     for (const s of slugs) { const from = "/post/" + encodeURIComponent(s); if (!have.has(from) && slugs.has(s)) wanted.push({ from, to: filePath(s), options: { forceReplace: true } }); }
     // Topic addresses open the pre-rendered topic pages.
