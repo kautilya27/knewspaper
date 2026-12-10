@@ -621,6 +621,7 @@ async () => {
   for (const p of Object.keys(text)) if (/^[^/]+\.html$/.test(p)) { const h = bust(text[p]); if (h !== text[p]) { text[p] = h; changed.add(p); } }
   for (const p of Object.keys(out)) if (/\.html$/.test(p)) out[p] = bust(out[p]);
   for (const p of changed) if (!out[p]) out[p] = text[p];
+  delete out["submit-article.html"]; // merged into Write for us (10 Dec 2026); deleted below
 
   // ---------------------------------------------------------------- upload
   // Pages of articles that are no longer published are removed.
