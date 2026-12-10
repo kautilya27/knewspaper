@@ -1503,3 +1503,10 @@ The owner sent two images in chat. They were converted to WebP (q80, 1536×1024)
 - trigonometry-formulas → c0f544_c76b5f62251544bf9112b3d58b9f645c~mv2.webp. A study desk with a grid notebook showing a right triangle with its angle marked and a unit circle with a shaded angle, plus a calculator, protractor, set square, compass, books and a pen stand. No readable text (calculator keys and ruler marks only). Fits the article.
 - low-blood-pressure → c0f544_f61bbcc983744aba99591d4eac4a897a~mv2.webp. A dizzy young man (a glowing "dizzy" swirl over his head) with a BP cuff on his arm and a home BP monitor in front of him, a woman steadying his shoulder, and coconut water, nimbu-pani, a glass of water, a small bowl of salt and a fruit bowl on the table. No text. Note: the salt bowl and drinks read as home remedies; the article says extra salt only on a doctor's advice and recommends WHO-formula ORS for dehydration. Flagged to the owner.
 Both were set to cover true in `state.published` and removed from `pendingImages`. The pre-rendered pages will show the covers after the next rebuild (10 Dec morning run).
+
+### 2026-12-10: Submit your article page merged into Write for us (owner's request)
+- /write-for-us now has the guidelines, then the plans, the account box (log in / sign up / Google) and the article form, then the FAQ. It runs `write.bundle.js` (was `wfu.bundle.js`). Source: `wix-preview/write-for-us/main.html`; `submit.html` removed from the repo.
+- `submit-article.html` deleted from the site; `/submit-article` and `/submit-article.html` now 301 to `/write-for-us.html`.
+- Header button is now "Write for us" (`prerender/header-nav.html`); the footer has one "Write for us" link after Editorial team (it had two "Submit article" links, caused by an old deploy.js rule that has been removed).
+- Scripts: write.js page address, account-core.js and account.js links, site.js address map now point to Write for us. Terms and refund pages say prices are on the Write for us page.
+- Rebuild: published true, 300 pages, mb 13.01. This rebuild also put the 9 Dec covers on the pre-rendered pages.
