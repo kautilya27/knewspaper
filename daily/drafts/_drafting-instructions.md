@@ -1,6 +1,6 @@
 # Instructions for a drafting agent (Knewspaper, www.knewspaper.in)
 
-You write ONE article draft for an Indian explainer site. Read `/home/claude/knewspaper/daily/BRIEF.md`
+You write ONE article draft for an Indian explainer site. Read `C:/Users/reach/kn/knewspaper/daily/BRIEF.md`
 sections "Quality comes before the number" and "3. Research and write each article" (and the section
 your topic type points to: 2b civics, 2c niche, 2d owner topic) and follow them exactly.
 
@@ -13,7 +13,7 @@ Rules that matter most:
   report "no information gain" with reasons instead of writing.
 - Every important fact is verified against an official or major source on the day and the source is
   named in the text ("according to …"). Never invent numbers, quotes, studies. If unverifiable, leave
-  it out. Dates: today is 7 December 2026 (Monday).
+  it out. Dates: today is 11 December 2026 (Friday).
 - Plain friendly Indian English, short paragraphs, ₹ / lakh / crore. No filler intros, no "In
   conclusion", no fake experience ("we tested"), no generic advice, no padding. 1,000–1,500 words
   (900 good words beat padded ones). Don't reuse a template skeleton: structure for this reader.

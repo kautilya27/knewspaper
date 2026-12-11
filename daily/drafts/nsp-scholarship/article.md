@@ -1,4 +1,4 @@
-**Quick answer:** NSP scholarships are applied for on the National Scholarship Portal, [scholarships.gov.in](https://scholarships.gov.in/). You first create a One-Time Registration (OTR) number using your Aadhaar and a face scan in the NSP OTR app, then log in with that OTR and apply for the schemes you qualify for. For 2026-27, most central schemes on the portal were still accepting applications until **31 December 2026** when we checked on 9 December 2026, but a few have already closed.
+**Quick answer:** NSP scholarships are applied for on the National Scholarship Portal, [scholarships.gov.in](https://scholarships.gov.in/). You first create a One-Time Registration (OTR) number using your Aadhaar and a face scan in the NSP OTR app, then log in with that OTR and apply for the schemes you qualify for. For 2026-27, most central schemes on the portal accept student applications until **31 December 2026** (as shown on 11 December 2026), but two pre-matric schemes closed on 31 October and two others closed on 11 December.
 
 The OTR is a one-time step: according to the portal, it is a unique number valid for your whole academic career, and it has been compulsory since 2024-25. From 2026-27 you can apply for **one merit-based scheme plus one or more welfare-based schemes**, if you meet their conditions.
 
@@ -7,7 +7,7 @@ The OTR is a one-time step: according to the portal, it is a unique number valid
 According to the NSP's OTR FAQ, keep these ready:
 
 - **An active mobile number** that is linked to your Aadhaar.
-- **Aadhaar number.** If you don't have Aadhaar yet, you can use your Aadhaar Enrolment ID (EID) slip, or a parent's or guardian's Aadhaar if you are a minor. You must add your own Aadhaar within one month, or the OTR may be suspended.
+- **Aadhaar number.** If you don't have Aadhaar yet, you can use your Aadhaar Enrolment ID (EID) slip, or a parent's or guardian's Aadhaar if you are a minor. You must add your own Aadhaar within one month, as the OTR FAQ requires.
 - **A bank account seeded with Aadhaar for DBT.** Scholarships are paid by Direct Benefit Transfer, so the account needs to be Aadhaar-seeded with NPCI. The portal points students to NPCI's BASE platform to check or seed this themselves.
 - **An Android phone** for the face scan (the NSP OTR app and UIDAI's AadhaarFaceRD app are on the Google Play Store).
 - For the application: previous-year marksheet, income certificate, caste certificate if you apply under a reserved category, and a disability certificate or UDID if relevant.
@@ -49,24 +49,24 @@ The portal's own announcements and FAQ list these fixes:
 
 ## NSP scholarship schemes list 2026-27 (central schemes)
 
-The portal listed 31 central schemes on 9 December 2026. Here are the main ones, from school to college. Check each scheme's guidelines on the portal before applying.
+The portal listed 31 central schemes on 11 December 2026. Here are the main ones, from school to college. Check each scheme's guidelines on the portal before applying.
 
 | Scheme | Who can apply | Family income limit | Amount | Student deadline (as shown on NSP) |
 |---|---|---|---|---|
-| National Means-cum-Merit Scholarship (NMMSS) | Class 9 students in government, aided or local body schools who clear the state selection test (renewal till Class 12) | ₹3.5 lakh a year | ₹12,000 a year | Closed on 15 Nov 2026 |
-| PM YASASVI Top Class School (OBC, EBC, DNT) | Class 9 and 11 students in notified top-class schools | ₹2.5 lakh a year | Up to ₹75,000 (Class 9–10), up to ₹1.25 lakh (Class 11–12) | Closed on 30 Nov 2026 |
+| National Means-cum-Merit Scholarship (NMMSS) | Students in government, aided or local body schools selected through the state test in Class 8, for Class 9 onward (renewal till Class 12) | ₹3.5 lakh a year | ₹12,000 a year | NSP shows student applications open till 31 Dec 2026, but institute verification closed on 30 Nov 2026 (the Ministry's last announced extension was to 15 Nov), so a new application can't be verified. Ask your school or state nodal officer. |
+| PM YASASVI Top Class School (OBC, EBC, DNT) | Class 9 and 11 students in notified top-class schools | ₹2.5 lakh a year | Up to ₹75,000 (Class 9–10), up to ₹1.25 lakh (Class 11–12) | Fresh applications open till 31 Dec 2026 (students from Rajasthan, Kerala and Karnataka must wait for a separate notice) |
 | Pre-matric / post-matric scholarship for students with disabilities | Class 9–10 (pre-matric) or Class 11 to PG (post-matric), at least 40% disability | ₹2.5 lakh a year | As per guidelines | Pre-matric closed 31 Oct 2026; post-matric 31 Dec 2026 |
-| PM-USP Central Sector Scholarship (CSSS) | Students above the 80th percentile in Class 12 of their board, in regular college courses | ₹4.5 lakh a year | ₹12,000 a year (UG), ₹20,000 a year (PG) | Fresh: 31 Dec 2026; renewals closed 31 Oct 2026 |
-| AICTE Pragati, Saksham, Swanath | AICTE-approved degree or diploma: girls (Pragati), students with 40%+ disability (Saksham), orphans, students who lost a parent to COVID-19, wards of armed forces or central paramilitary personnel martyred in action, and some other hardship cases (Swanath) | ₹8 lakh a year | ₹50,000 a year | 31 Dec 2026 |
-| Top Class Education for SC students | SC students in notified institutions such as IITs, IIMs, NITs, NLUs | ₹8 lakh a year | Full tuition (capped at ₹2 lakh a year in private institutes) plus an academic allowance | 31 Dec 2026 |
+| PM-USP Central Sector Scholarship (CSSS) | Students above the 80th percentile in Class 12 of their board, in regular college courses | ₹4.5 lakh a year | ₹12,000 a year (UG), ₹20,000 a year (PG) | Fresh and renewal: 31 Dec 2026 |
+| AICTE Pragati, Saksham, Swanath | AICTE-approved degree or diploma: girls (Pragati), students with 40%+ disability (Saksham), orphans, students who lost a parent or both parents to COVID-19, wards of armed forces or central paramilitary personnel martyred in action (Swanath) | ₹8 lakh a year | ₹50,000 a year | 31 Dec 2026 |
+| Top Class Education for SC students | SC students in notified institutions such as IITs, IIMs, NITs, NLUs | ₹8 lakh a year | Full tuition (capped at ₹2 lakh a year in private institutes) plus an academic allowance | 11 Dec 2026 |
 
-Also open till 31 December: PM YASASVI for college students (OBC, EBC, DNT), Top Class Education for students with disabilities, the PM Scholarship schemes for wards of CAPF, Assam Rifles, martyred police and Railways personnel, UGC's Ishan Uday and PG scholarships, ICAR scholarships, and the Ministry of Tribal Affairs' fellowship and scholarship for ST students. State scholarships are listed separately.
+PM YASASVI for college students (OBC, EBC, DNT) also closed for student applications on 11 December 2026. Open till 31 December: Top Class Education for students with disabilities, the PM Scholarship schemes for wards of CAPF, Assam Rifles, martyred police and Railways personnel, UGC's Ishan Uday and PG scholarships, ICAR scholarships, and the Ministry of Tribal Affairs' fellowship and scholarship for ST students. State scholarships are listed separately.
 
 Sources: NSP scheme list; Ministry of Education releases on NMMSS (PIB, October 2026); the NSP's CSSS and disability-scholarship FAQs; Social Justice Ministry notices on PM YASASVI and the Top Class SC scheme.
 
 ### Deadlines keep moving, so check twice
 
-The Education Ministry extended the NMMSS deadline three times (to 30 September, 31 October and then 15 November), and the portal now shows it closed on 15 November. PM-USP CSSS had a 30 November date in a portal announcement, while the scheme list showed 31 December when we checked. After you submit, your **institute** (L1) and then the **district or state nodal officer** (L2) must verify the form by their own later dates, so applying early gives them time.
+The Education Ministry extended the NMMSS deadline three times (to 30 September, 31 October and then 15 November), and although the NMMSS row on NSP still shows student applications open till 31 December, institute verification closed on 30 November, so a new application can't be verified; ask your school or state nodal officer. For PM-USP CSSS, a portal announcement gives 31 December 2026 as the last date for both fresh and renewal applications, with institute verification by 15 January 2027 and nodal-officer verification by 31 January 2027. After you submit, your **institute** (L1) and then the **district or state nodal officer** (L2) must verify the form by their own later dates, so applying early gives them time.
 
 ## Common reasons NSP applications are rejected or marked defective
 
@@ -78,7 +78,7 @@ The portal separates two outcomes. A **defective** application can be corrected 
 - **Bank account not Aadhaar-seeded** for DBT, so payment fails even after approval.
 - **Picking two merit-based schemes.** From 2026-27 the portal allows only one, so choose carefully.
 - **Verification not done in time** by the institute or the state. Follow up with your college's nodal officer before the L1 date.
-- **Renewal missed.** For CSSS, renewal needs at least 50% marks and 75% attendance, and you must submit a renewal application on NSP every year. For 2026-27, the portal's announcement gave 31 October 2026 as the last date for CSSS renewals, so only fresh CSSS applications are still shown as open.
+- **Renewal missed.** For CSSS, renewal needs at least 50% marks and 75% attendance, and you must submit a renewal application on NSP every year. For 2026-27, CSSS renewals (and renewals of the special scholarship for Jammu & Kashmir and Ladakh) are open till 31 December 2026.
 
 Track your status by logging in with your OTR. If it says "defective", read the remark, fix the document and resubmit before the defect deadline. For CSSS renewals, colleges often report grades as CGPA; our guide on [converting CGPA to percentage](https://www.knewspaper.in/post/cgpa-to-percentage) explains official university formulas.
 
@@ -100,4 +100,4 @@ According to the portal, you can apply for one merit-based scheme and one or mor
 
 ### What is the last date for NSP scholarship 2026-27?
 
-When we checked on 9 December 2026, most central schemes showed 31 December 2026 as the last date for students. NMMSS, PM YASASVI (schools) and the pre-matric disability scheme had already closed, so check your scheme's row on scholarships.gov.in.
+On 11 December 2026, most central schemes showed 31 December 2026 as the last date for students. The pre-matric scholarship for students with disabilities and the pre-matric financial assistance for wards of Beedi, Cine, IOMC and LSDM workers closed on 31 October, Top Class Education for SC students and PM YASASVI (colleges) closed on 11 December, and the NMMSS row shows 31 December but institute verification closed on 30 November, so check your scheme's row on scholarships.gov.in.

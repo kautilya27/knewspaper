@@ -1,6 +1,6 @@
-**Quick answer:** An e-Khata is the digital property record that Bengaluru's civic body now issues for every property in its limits. You apply on the e-Khata portal of the Greater Bengaluru Authority (GBA), now called e-Aasthi 2.0, with your sale deed, property tax (SAS) number, BESCOM RR number, a GPS photo of the property and Aadhaar-based KYC. Since 30 September 2024 you need it to register a sale in the city, according to *Deccan Herald*. Since late November 2026, GBA has been sending free e-Khata PDFs with each property's ePID to about 24 lakh owners on WhatsApp, so check your messages before you apply. The portal is GBAeAasthi.karnataka.gov.in.
+**Quick answer:** An e-Khata is the digital property record that Bengaluru's civic body now issues for every property in its limits. You apply on the e-Khata portal of the Greater Bengaluru Authority (GBA), now called e-Aasthi 2.0, with your sale deed, property tax (SAS) number, BESCOM RR number, a GPS photo of the property and Aadhaar-based KYC. Since 30 September 2024 you need it to register a sale in the city, according to *Deccan Herald*. Since late November 2026, GBA has been sending free e-Khata PDFs with each property's ePID to about 24 lakh owners on WhatsApp, so check your messages before you apply. If the WhatsApp PDF is only a draft e-Khata, you still need a final e-Khata before you can sell. The portal is GBAeAasthi.karnataka.gov.in.
 
-A-Khata and B-Khata are not the same thing as e-Khata. They describe the legal status of the property. A-Khata means it was built or laid out with proper approvals. B-Khata means the property pays tax but was built without approvals, for example a revenue site or a site in an unapproved layout. Since November 2025, eligible B-Khata sites have been able to apply online to convert to A-Khata. The fee is a percentage of the site's guidance value.
+A-Khata and B-Khata are not the same thing as e-Khata. They describe the legal status of the property. A-Khata means it was built or laid out with proper approvals. B-Khata means the property pays tax but was built without approvals, for example a revenue site or a site in an unapproved layout. Since November 2025, eligible B-Khata sites have been able to apply online to convert to A-Khata. The fee is a percentage of the site's guidance value, plus a fixed software charge.
 
 ## What changed in 2025-26: BBMP became GBA
 
@@ -48,9 +48,9 @@ An encumbrance certificate is no longer needed for the e-Khata application itsel
 5. If it doesn't appear, use the "can't find my property" option, upload your old Khata and give your SAS number.
 6. Submit and track the application. Once officials verify it, download the **final e-Khata**. GBA notes that an e-Khata is not a sale deed and is not conclusive proof of ownership.
 
-If you can't apply yourself, there is a doorstep service through Janasevaka. *Deccan Herald* reported a ₹115 visit charge, ₹5 per scanned page and ₹45 for the application.
+If you can't apply yourself, there is a doorstep service through Janasevaka. *Deccan Herald* reported a ₹115 visit charge, ₹5 per scanned page and ₹45 for the application. GBA revised its e-Khata service charges in 2026 and reports differ on the issuance fee (₹125 earlier, according to *Deccan Herald*; ₹400 according to a Trade Brains report in October 2026), so check the amount shown on the portal before paying.
 
-**How long it takes:** In January 2026 GBA said it had received about 9.11 lakh e-Khata applications and processed 99.22% of them. Officials said most are cleared within two days, and asked owners to allow three to four days. Mutations and corrections can take 10 to 15 days. GBA has warned owners not to pay middlemen and gives a helpline: **94806 83695**.
+**How long it takes:** In January 2026 GBA said it had received about 9.11 lakh e-Khata applications and processed 99.22% of them. Officials said most are cleared within two days. GBA has warned owners not to pay middlemen and gives a helpline: **94806 83695**.
 
 ## B-Khata to A-Khata conversion: the scheme, step by step
 
@@ -67,7 +67,7 @@ GBA announced a one-time scheme in October 2025 and opened applications on 1 Nov
 
 | Site size | Where to apply | What you need |
 |---|---|---|
-| Up to 2,000 sq m | Online on the GBA B-to-A Khata service ([bbmp.karnataka.gov.in/BtoAKhata](https://bbmp.karnataka.gov.in/BtoAKhata/)), at help desks in each corporation office, or Bengaluru One centres | Final e-Khata ePID, Aadhaar authentication of the owner, and consent to hand over any private road to the public |
+| Up to 2,000 sq m | Online through GBA's e-Aasthi 2.0 portal (GBAeAasthi.karnataka.gov.in), which has offered B-to-A conversion since September 2026, at help desks in each corporation office, or Bengaluru One centres | Final e-Khata ePID, Aadhaar authentication of the owner, and consent to hand over any private road to the public |
 | Above 2,000 sq m | BPAS portal, through a registered architect or engineer | Site documents, CAD drawings, ₹500 scrutiny fee, then fees decided after inspection |
 
 ### Steps for most owners (up to 2,000 sq m)
@@ -82,23 +82,23 @@ GBA announced a one-time scheme in October 2025 and opened applications on 1 Nov
 
 ## How much does conversion cost?
 
-The fee is set as a percentage of the site's **guidance value**, the government's minimum value for the property used for stamp duty. It has changed during the scheme:
+The fee is set as a percentage of the site's **guidance value**, the government's minimum value for the property used for stamp duty. On top of this, GBA's new fee structure adds a software charge of ₹2,000 for residential properties (₹10,000 for non-residential), according to Trade Brains. The percentage has changed during the scheme:
 
 | Period | Fee | Source |
 |---|---|---|
 | From 1 Nov 2025 | 5% of guidance value | PTI, *Deccan Herald* |
-| 100 days from 15 May 2026 (ended 23 August 2026) | 2% of guidance value | *Deccan Herald*, 13 May 2026 |
+| 15 May to 23 August 2026 | 2% of guidance value | *Deccan Herald*, 13 May 2026 |
 | After the 100-day window | Back to 5% | *Deccan Herald*, 13 May 2026 |
 
-**Worked example (illustrative only):** Suppose a 30x40 site (1,200 sq ft) has a guidance value of ₹5,000 per sq ft. The site's guidance value is ₹60 lakh. At 5%, the conversion fee is ₹3 lakh. At the 2% rate it would have been ₹1.2 lakh. The portal calculates your actual amount from the official guidance value for your area.
+**Worked example (illustrative only):** Suppose a 30x40 site (1,200 sq ft) has a guidance value of ₹5,000 per sq ft. The site's guidance value is ₹60 lakh. At 5%, the conversion fee is ₹3 lakh. At the 2% rate it would have been ₹1.2 lakh. Add the ₹2,000 software charge for a residential site. The portal calculates your actual amount from the official guidance value for your area.
 
-The cut was GBA's response to poor uptake. *Deccan Herald* reported only 1,169 applications in the first week, and Oneindia put the total at about 7,000 by February 2026, against roughly 7 lakh eligible properties. Officials blamed the 5% fee. Even at 2%, uptake stayed low: by the time the window closed, GBA had received about 75,000 applications and approved 24,965, according to NewsKarnataka. The guidance value used here is the same one that sets [stamp duty and registration charges](https://www.knewspaper.in/post/stamp-duty-and-registration-charges), so you can check it on the Kaveri portal before applying.
+The cut was GBA's response to poor uptake. *Deccan Herald* reported only 1,169 applications in the first week. Officials blamed the 5% fee and the compulsory e-Khata step. Even at 2%, uptake stayed low: 24,965 conversions had been approved by mid-August, according to NewsKarnataka, and GBA sources put applications at about 75,000 by the deadline. The guidance value used here is the same one that sets [stamp duty and registration charges](https://www.knewspaper.in/post/stamp-duty-and-registration-charges), so you can check it on the Kaveri portal before applying.
 
 ## Is there a deadline?
 
 There is no confirmed final closing date for the GBA scheme. Two dates often get mixed up:
 
-- **The 2% window** ran for 100 days from 15 May 2026 and ended on 23 August 2026. Some reports described the scheme itself as closed at that point, with no extension announced. GBA's e-Aasthi 2.0 platform, launched on 21 September 2026, still lists B-to-A conversion among its services, and property sites report that new applications are charged 5%.
+- **The 2% window** ran from 15 May to 23 August 2026. Some reports described the scheme itself as closed at that point, with no extension announced. GBA's e-Aasthi 2.0 platform, launched on 21 September 2026, still lists B-to-A conversion among its services, and property sites report that new applications are charged 5%.
 - **31 December 2027** comes from a Karnataka Revenue Department order dated 9 September 2026, reported by Oneindia and Trade Brains. It extends B-to-A conversion to urban local bodies and gram panchayats across Karnataka for sites up to 1,000 sq m. Urban B-Khatas must have been recorded on or before 10 September 2024, and rural ones on or before 7 April 2025. Government, forest, gomala and B-Kharab land, lakes, drains, roads, land under acquisition and land under a court stay are excluded.
 
 The state Cabinet approved this statewide rollout on 8 January 2026, modelled on the GBA scheme, according to *Deccan Herald*. If your property is inside GBA limits, check the fee and closing date shown on the GBA portal on the day you apply.

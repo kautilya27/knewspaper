@@ -1021,6 +1021,13 @@
       "title": "Trigonometry Formulas: Class 10 and 11 List by NCERT Chapter, Worked Examples and Common Mistakes",
       "source": "plan #112",
       "cover": true
+    },
+    {
+      "date": "2026-12-11",
+      "slug": "e-khata-bangalore",
+      "title": "Bengaluru e-Khata Explained: A-Khata vs B-Khata, How to Apply and Convert (2026)",
+      "source": "niche #62",
+      "cover": false
     }
   ],
   "skippedPlan": [
@@ -1227,9 +1234,23 @@
     {
       "order": 111,
       "reason": "Depression SSRIs skipped without drafting on 9 Dec: a prescription-medicine topic (choice, side effects, starting/stopping) that needs a medical professional's judgement to write safely; the brief bans treatment and dosage content."
+    },
+    {
+      "order": 113,
+      "reason": "Quotes About Death skipped without drafting on 11 Dec: no information gain (a quote list; nothing Indian, official or verifiable to add)."
+    },
+    {
+      "order": 114,
+      "reason": "IT Resume Example skipped without drafting on 11 Dec: overlaps the site's how-to-make-a-resume, student-resume, resume-action-verbs and canva-resume articles; no information gain."
+    },
+    {
+      "order": 115,
+      "reason": "Heart Rate (normal-heart-rate) failed the gate twice on 11 Dec (gate 1: irregular-pulse tip credited to Healthdirect instead of BHF, red-flag list credited only to NHS palpitations guidance, FAQ typo; gate 2: \"before you get out of bed\" credited to the AHA, NHS family-history point misquoted). All fixes applied in daily/drafts/heart-rate/; worth re-gating."
     }
   ],
-  "pendingImages": [],
+  "pendingImages": [
+    "e-khata-bangalore"
+  ],
   "preparedImages": {
     "how to stop procrastinating": {
       "id": "c0f544_54c5cc8fb1e545f9a4c89f8d7a5da9f0~mv2.jpg",
@@ -1299,6 +1320,10 @@
     {
       "order": 26,
       "reason": "Census draft failed the gate twice on 9 Dec (gate 1: delimitation and women's reservation bullets out of date after the 132nd Amendment and Delimitation (Second) Bill passed on 1 and 3 Dec 2026; critics' demand misstated; gate 2: 'originally February 2027 everywhere' wrong (snow-bound areas always Sept 2026), snow-bound revisional round 1-5 Oct missing, Manipur quote is 'till further declaration' not 'till further orders', critics' paragraph merged the LoPs' letter with a later spokesperson demand, ratification status stale (five states ratified 7 Dec)). Census Act sections, schedule table, 16th FC weights, ₹11,718.24 cr, 33/40 questions and no-party fairness verified by both gates; all fixes applied in daily/drafts/census/; dropped per the gate rule, owner may ask for it to be re-gated."
+    },
+    {
+      "order": 27,
+      "reason": "Panchayati Raj failed the gate twice on 11 Dec (gate 1: 50% women list missed Andhra Pradesh, older Parliament reply cited, RBI data superseded by the 19 Nov 2026 report, gram sabha defined in Art. 243(b) not 243A; gate 2: women representatives now 49.75% (12,06,013 of 24,24,108, Lok Sabha 16 Dec 2025), a caveat misplaced by an editing slip). All fixes applied in daily/drafts/panchayati-raj/; the 2,62,738 panchayat count has no found source: check before re-gating."
     }
   ],
   "usedNiche": [
@@ -1351,7 +1376,8 @@
     57,
     58,
     60,
-    61
+    61,
+    62
   ],
   "skippedNiche": [
     {
@@ -1399,12 +1425,8 @@
       "reason": "IP68 vs IP69 draft failed the gate twice on 7 Dec (gate 1: Samsung Care+ two-claims-a-year limit applied to both plans though the Comprehensive plan allows one; Apple 6 m claim missed that the iPhone SE (2nd/3rd gen) is IP67; gate 2: the corrected Apple list still left out the iPhone Duo). IEC 60529 test conditions, BIS IS/IEC 60529:2001, IP69K figures and all four brands' India warranty quotes verified by both gates; all fixes applied in daily/drafts/ip68-vs-ip69/; dropped per the gate rule, owner may ask for it to be re-gated."
     },
     {
-      "order": 62,
-      "reason": "Bengaluru e-Khata draft failed the gate twice on 9 Dec (gate 1: uptake figure 'fewer than 7,000 in about six months' unverified/conflicting, 2% window end date and post-window status unclear, missing the WhatsApp e-Khata PDF drive of 27 Nov 2026 and the portal address; gate 2: 'B-Khata is not eligible for bank loans' presented as Deccan Herald's words, while DH says most banks refuse loans). GBA takeover, e-Aasthi 2.0, fee timeline (5% / 2% to 23 Aug 2026), statewide 9 Sep order, Janasevaka charges and the worked example verified by both gates; all fixes applied in daily/drafts/e-khata/; dropped per the gate rule, owner may ask for it to be re-gated."
-    },
-    {
       "order": 63,
-      "reason": "NSP scholarship draft failed the gate twice on 9 Dec (gate 1: NMMSS extended three times not twice, AICTE Swanath eligibility incomplete, CSC services list overstated; gate 2: CSSS renewal described as 'a new application every year' and the table's 31 Dec date not separated from renewals, which closed 31 Oct 2026). All 31 schemes' portal deadlines, income limits and amounts, OTR/face-auth steps, error 904 and defective-vs-rejected verified by both gates; all fixes applied in daily/drafts/nsp-scholarship/; dropped per the gate rule, owner may ask for it to be re-gated."
+      "reason": "NSP scholarship re-gated on 11 Dec and failed twice again (gate 1: portal deadlines had moved: Top Class SC and PM YASASVI college close 11-12-2026, YASASVI school reopened till 31-12-2026, CSSS fresh and renewal till 31-12-2026; gate 2: NMMSS row on NSP still shows 31-12-2026 though institute verification closed 30-11-2026, Swanath eligibility overstated). All fixes applied in daily/drafts/nsp-scholarship/; owner chose to keep the two-fail rule. Dates in it go stale fast: recheck the portal before any re-gate."
     }
   ],
   "usedOwner": [

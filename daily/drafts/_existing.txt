@@ -1,3 +1,9 @@
+trigonometry-formulas | Trigonometry Formulas: Class 10 and 11 List by NCERT Chapter, Worked Examples and Common Mistakes
+low-blood-pressure | Low Blood Pressure Symptoms: Causes, Shock Signs and What to Do When You Feel Faint
+circumference-of-a-circle | Circumference of a Circle: Formula, Reverse Sums, Arc Length and the Running Track Puzzle
+what-is-ecstasy | What Is Ecstasy (MDMA)? Effects, Real Risks and the Law in India Under the NDPS Act
+ltcg-tax-on-shares | Capital Gains Tax on Shares and Equity Mutual Funds: Rates, ₹1.25 Lakh Exemption and Worked Examples
+is-moonlighting-legal-in-india | Is Moonlighting Legal in India? Side Jobs, Contracts and How Employers Find Out
 vitamin-b12-deficiency | Vitamin B12 Deficiency: Symptoms, Causes, Vegetarian Sources and India's Latest Data
 cgpa-to-percentage | CGPA to Percentage: Official Formulas of CBSE, VTU, Anna University, KTU, IISc and NIT Trichy
 odd-numbers | Odd Numbers: Meaning, 1 to 100 List, Rules, Sum Formula and NCERT Examples
@@ -501,3 +507,26 @@ is-masturbation-healthy | Is Masturbation Healthy? Benefits, Myths and When It C
 top-3-cricket-content-creators-on-youtube | Top 3 Cricket Content Creators on YouTube in India (2026): Best Cricket YouTubers
 best-pickup-lines-for-flirting | Best Flirting Pickup Lines (Funny, Cute, Clean & Cheesy!)
 harry-brook-pulls-out-of-ipl-2024-due-to-personal-reasons | Why Harry Brook Pulled Out of IPL 2024, His 2025 Withdrawal and the IPL Ban Explained
+
+CATEGORIES:
+sports | Sports
+education | Education
+fashion | Fashion
+food | Food
+health-fitness | Health & Fitness
+entertainment | Entertainment
+technology | Technology
+travel | Travel
+marketing | Marketing
+sociology-and-society | Sociology & Society
+history | History
+fesrival | Festival
+science | Science
+business | Business
+relationships | Relationships
+gaming | Gaming
+anime | Anime
+finance | Finance
+career | Career
+devotional | Devotional
+real-estate | Real Estate
