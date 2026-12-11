@@ -1525,3 +1525,8 @@ No run on 10 Dec. Today's run was started by the owner in chat ("publish 3 new a
 
 Image prompts:
 - Bengaluru e-Khata Explained: A-Khata vs B-Khata, How to Apply and Convert (2026): create image for this article topic without any text
+
+### 2026-12-11 (after the run): cover from the owner for today's article
+The owner sent the image in chat. It was already a WebP at 1536×1024, so it was saved as is to `daily/images/e-khata-bangalore.webp` (commit ae82d1c), imported into Wix Media from the repo's raw URL, and set as the cover with the same steps as `set-cover-template.js`:
+- e-khata-bangalore → c0f544_1a13ebfd253a41c4adc90ac69def3be2~mv2.webp. A desk by a window looking out on Vidhana Soudha and the Bengaluru skyline: a brown certificate with a house icon and an arrow pointing to a blue certified one (B-Khata to A-Khata), a laptop showing a property record with a green tick, an outline map of Bengaluru, house keys, a model house and a pen. No readable text. Fits the article.
+Set to cover true in `state.published` and removed from `pendingImages`. The pre-rendered page will show the cover after the next rebuild.

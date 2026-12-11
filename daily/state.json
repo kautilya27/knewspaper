@@ -1027,7 +1027,7 @@
       "slug": "e-khata-bangalore",
       "title": "Bengaluru e-Khata Explained: A-Khata vs B-Khata, How to Apply and Convert (2026)",
       "source": "niche #62",
-      "cover": false
+      "cover": true
     }
   ],
   "skippedPlan": [
@@ -1248,9 +1248,7 @@
       "reason": "Heart Rate (normal-heart-rate) failed the gate twice on 11 Dec (gate 1: irregular-pulse tip credited to Healthdirect instead of BHF, red-flag list credited only to NHS palpitations guidance, FAQ typo; gate 2: \"before you get out of bed\" credited to the AHA, NHS family-history point misquoted). All fixes applied in daily/drafts/heart-rate/; worth re-gating."
     }
   ],
-  "pendingImages": [
-    "e-khata-bangalore"
-  ],
+  "pendingImages": [],
   "preparedImages": {
     "how to stop procrastinating": {
       "id": "c0f544_54c5cc8fb1e545f9a4c89f8d7a5da9f0~mv2.jpg",
