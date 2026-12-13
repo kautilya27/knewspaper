@@ -1543,3 +1543,9 @@ Topics: owner #5 (GEO, Saturday owner topic; knowthecompany.com was finally read
 Image prompts:
 - Property Mutation (Dakhil Kharij): State-Wise Portals, Time Limits, Appeals and Why It Isn't Title: create image for this article topic without any text
 - What Does a Governor Do? Powers, Discretion and What the Supreme Court Has Said: create image for this article topic without any text
+
+### 2026-12-13 (after the run): covers from the owner for today's articles
+Both were already WebP at 1536×1024, so they were saved as is (commit 7e8fd25), imported into Wix Media from the repo's raw URLs, and set as covers with UPDATE_PUBLISH:
+- governor-powers → c0f544_a9d5ee00992e41c28006eaeeb43629d3~mv2.webp. A desk with a chair bearing the national emblem, a sealed document, gavel, scales and law books, with an India map on the wall and Rashtrapati Bhavan-style and Supreme Court-style domes outside. No readable text. Fits the article.
+- property-mutation → c0f544_83ae3fcab85b46f98d4e45c960de5236~mv2.webp. A property document with a seal, a laptop showing a record with a green tick, an India map with location pins, a model house, gavel and scales. No readable text. Fits the article.
+Both set to cover true; pendingImages now empty. Rebuilt with deploy.js verbatim: the call timed out on the client again, but a read-back confirmed both covers are in the pre-rendered pages. mb not returned.
