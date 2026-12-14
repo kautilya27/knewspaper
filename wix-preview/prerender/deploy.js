@@ -168,7 +168,25 @@ async () => {
   // Only the newest KEEP articles (plus PIN) get a pre-rendered page: Wix static hosting refuses a
   // site over 20 MiB (owner's decision, 30 Nov 2026). Older articles open through /post.html?slug=.
   const KEEP = 300;
-  const PIN = [];
+  // PIN (14 Dec 2026, owner): older articles with the most Google traffic (Search Console, last 16 months:
+  // 96% of the clicks that went to articles outside the newest 300). They keep a pre-rendered page whatever their age.
+  const PIN = [
+    "ab-cricinfo-real-name", "arihant-vs-oswaal-books", "amma-diarylo-konni-pageelu-book-review",
+    "educart-vs-oswaal", "top-guest-posting-sites-for-the-fashion-niche",
+    "top-guest-posting-sites-for-health-fitness-niche", "top-education-guest-posting-sites",
+    "arihant-vs-lucent", "motorola-vs-oneplus", "what-happened-to-zenitsu",
+    "top-guest-posting-sites-for-the-sports-niche", "top-10-best-web-series",
+    "top-food-guest-posting-sites-in-india", "arihant-vs-educart", "book-vs-screen",
+    "top-omegle-alternatives", "can-a-student-apply-for-olympiad-after-class-12",
+    "top-3-cricket-content-creators-on-youtube", "is-genjutsu-possible-in-real-life",
+    "how-much-minimum-salary-is-needed-in-gurgaon", "excuses-for-taking-leave-from-office",
+    "best-valorant-agents-for-bad-aim", "kakashi-vs-gojo",
+    "decoding-security-deposits-a-guide-to-renting-flats-in-mumbai", "ab-cricinfo-net-worth",
+    "health-and-fitness-guest-posting-websites", "increase-fps-in-bgmi",
+    "only-indian-cricketer-to-win-all-4-icc-trophies-virat-kohli", "genshin-impact-vs-valorant",
+    "boat-vs-jbl", "curious-case-of-pan-am-flight-914", "why-kakashi-did-not-marry", "who-was-chanakya",
+    "what-is-snapchat-streak", "why-muzan-is-afraid-of-yoriichi", "side-effects-of-masturbation"
+  ];
   const pre = MODE === "test" ? new Set(TEST) : new Set([...[...posts].sort((a, b) => String(b.firstPublishedDate).localeCompare(String(a.firstPublishedDate))).slice(0, KEEP).map((p) => p.slug), ...PIN.filter((s) => slugs.has(s))]);
   // Every article keeps its old address, /post/<slug>: canonical, sitemap, links and
   // the address bar all use it. The page itself is the file /post/<slug>.html, which
