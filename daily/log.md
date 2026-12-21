@@ -1556,3 +1556,7 @@ Both set to cover true; pendingImages now empty. Rebuilt with deploy.js verbatim
 - Stopgap (owner approved): `PIN` in deploy.js now lists the 36 older slugs with the most Search Console clicks (96% of the clicks to articles outside the newest 300). Rebuild with deploy.js as committed (5468e89), edits.json `[]`: timed out client-side, but read-back shows 335 post pages live (300 + 35; `health-and-fitness-guest-posting-websites` is an alias redirect to the pinned `top-guest-posting-sites-for-health-fitness-niche`), and every pinned `/post/<slug>` redirect points at `/post/<slug>.html`. Redirect changes take a few minutes to reach Wix's CDN.
 - Full fix proposed in `seo-notes/PLAN-SERVER-RENDERED-ARTICLES.md` (server-rendered `/post/<slug>` via Wix's Astro integration); waiting for the owner's go-ahead on phase 0.
 - Write for us (owner's requests, live edits recorded in `wix-preview/write-for-us/README-live-edits.md`): fixed the invisible "Submit your article" button text (styles.css), added the "How to find guest post websites" section with Google search strings and 2 FAQs.
+
+## 21 Dec 2026: schedule and volume
+- Owner: "publish daily 1-3 articles daily from tomorrow 10am". BRIEF.md now has a "1 to 3 a day, one run at 10:00 IST" section (maximum 3; aim for at least 1; gate unchanged; late runs publish). A daily task on the owner's computer (`knewspaper-daily-articles`) runs it from 22 Dec 2026.
+- The drafting and gate instructions no longer carry a fixed date (they said 13 Dec, with the wrong weekday).

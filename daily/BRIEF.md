@@ -9,7 +9,25 @@ Every day this job publishes **up to 3 new articles** (only ones that pass the q
 Each gets a featured image made with the owner's ChatGPT (in their Chrome), when Chrome is reachable.
 Never publish a duplicate of an article already on the site.
 
-## Up to 5 a day, one run (owner's decision of 25 Nov 2026)
+## 1 to 3 a day, one run at 10:00 IST (owner's decision of 21 Dec 2026)
+
+From 22 Dec 2026 the owner wants **1 to 3 articles published every day, in one run at 10:00 IST**.
+Where this section differs from anything below, this section wins.
+
+- **Maximum 3 a day** (replaces 5). Count the entries in `state.published` dated today (India time)
+  and never go above 3, including articles published by hand or in chat that day.
+- **Aim for at least 1.** If a topic fails its gates, try the next one, up to 5 drafts in a run. The
+  quality gate (3b) is never lowered to reach 1: a day with none is still correct if nothing passes.
+  Say so in the report.
+- **Topic order** is unchanged (owner topics on their days, civics, niche, plan, trending), stopping at
+  3 in total, with at most 1 health/psychology topic a day.
+- **Late runs are fine.** The schedule runs on the owner's computer, so a run can start late when the
+  computer was off. The "afternoon run" rule below no longer applies: publish as normal, whatever the
+  time. If today's log already has a completed scheduled run, publish nothing and stop.
+- **Drafts that failed two gates** stay in `daily/drafts/<dir>/` with the reasons in the log. Don't gate
+  them again unless the owner asks.
+
+## Up to 5 a day, one run (owner's decision of 25 Nov 2026; volume and times replaced above)
 
 From 25 Nov 2026 the owner wants **at most 5 articles a day, in one run a day (about 09:36 IST)**.
 This replaces the "up to 3" limit and the 2+1 topic mix below, and the earlier temporary "up to 10 a
@@ -299,7 +317,7 @@ from `pendingImages`.
 Run `wix-preview/prerender/deploy.js` verbatim as `code` (`hasMutations: true`) with
 `files` = `=== FILE: edits.json ===` / `[]` / `§END`. It pre-renders every article (including
 today's), updates the sitemap and adds the `/post/<slug>` addresses. Check that the result says
-`published: true`. Since 30 Nov 2026 only the newest 300 articles get a pre-rendered page (`KEEP` in deploy.js; `PIN` lists any older ones to keep), so `pages` stays at 300 and the oldest drop out to the regular article page (`/post.html?slug=`), with their redirects repointed by the same run.
+`published: true`. Since 30 Nov 2026 only the newest 300 articles get a pre-rendered page (`KEEP` in deploy.js; `PIN` lists any older ones to keep), so `pages` is 335 (300 + 35 pinned, since 14 Dec 2026) and the oldest drop out to the regular article page (`/post.html?slug=`), with their redirects repointed by the same run.
 **Size limit (27 Nov 2026):** the uploaded site may hold at most 20 MB (Wix's limit for uploaded
 sites; buying media storage doesn't raise it). After the 27 Nov slimming the rebuild writes about
 18.6 MB, and each new article adds roughly 35–40 KB. Report the result's `mb` in the log. If `mb` is
