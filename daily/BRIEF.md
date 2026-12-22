@@ -94,7 +94,14 @@ All files mentioned are in this repo (`kautilya27/knewspaper`, branch `main`), u
   `PUT-...-HERE` placeholder if the step says so). The shell cannot reach Wix.
 - Research: WebSearch / WebFetch.
 - Images: Claude in Chrome (`mcp__claude-in-chrome__*`, load them in one ToolSearch call). Load the
-  `chrome-browser` skill first if it is listed.
+  `chrome-browser` skill first if it is listed. **Always use the Chrome on the owner's own computer**
+  (owner, 22 Dec 2026: "always use the chrome which is in this device"). More than one Chrome can be
+  connected: before the first Chrome step, call `list_connected_browsers` and `select_browser` the one
+  with `onThisComputer: true` (its ChatGPT is the Business workspace). Don't just use whichever Chrome
+  answers first: on 22 Dec 2026 that was the wrong one.
+  **Owner, 22 Dec 2026: "dont use chatgpt if youre slow, give me the prompt in end and i will give you
+  images".** Covers are optional: if ChatGPT would slow the run, skip step 4, publish without a cover,
+  add the slug to `pendingImages`, and put the image prompts at the end of the report.
 
 ## Steps
 

@@ -33,7 +33,7 @@ Time limits below are taken from each state's Act, rules or government orders. W
 | State | Portal / office | Time limit in the rules | Fee | Appeal if rejected |
 |---|---|---|---|---|
 | Uttar Pradesh | RCCMS revenue court portal (vaad.up.nic.in); Tahsildar under Sections 33 to 35, UP Revenue Code 2006 | Undisputed: 45 days; disputed: 90 days (UP Revenue Department order, July 2025) | Check the portal | Sub-Divisional Officer within 30 days, Section 35(2) |
-| Bihar | Bihar Bhumi online dakhil kharij (biharbhumi.bihar.gov.in); Circle Officer (Anchal) | 18 days if no objection; 60 working days if objections are filed (Bihar Land Mutation Rules 2012, Rule 6 as substituted in 2017) | Check the portal | Land Reforms Deputy Collector (LRDC) within 30 days; appeal to be decided in 30 working days |
+| Bihar | Bihar Bhumi online dakhil kharij (biharbhumi.bihar.gov.in); Circle Officer (Anchal) | 35 working days if no objection; 75 working days if objections are filed (Bihar Land Mutation Rules 2012, Rule 6 as amended in 2020) | Check the portal | Land Reforms Deputy Collector (LRDC) within 30 days; appeal to be decided in 30 working days |
 | Delhi (urban) | MCD property tax portal (mcdonline.nic.in), now one unified online mutation policy for all of MCD | Notice of transfer due within 3 months, Section 128, DMC Act 1957; no fixed decision deadline we could verify | Check the portal | Check with MCD; title disputes go to civil court |
 | Maharashtra | Mahabhumi e-Ferfar system; Talathi enters, Circle Officer certifies | Report acquisition within 3 months (Section 149, MLRC); 15 days to object after notice (Rule 24, 1971 Record of Rights Rules) | Check the portal | Appeal under Section 247, revision under Section 257, MLRC |
 | Karnataka | Bhoomi land records (rural); e-Khata for Bengaluru property | Report acquisition within 3 months (Section 128, KLR Act) | Check the portal | Assistant Commissioner under Section 136(2), within 60 days |
@@ -88,7 +88,7 @@ The laws in Delhi, Maharashtra and Karnataka require you to report the change wi
 No. The Supreme Court held in Suraj Bhan (2007) and Jitendra Singh (2021) that mutation is only for fiscal purposes. Title comes from the registered deed or succession and is decided by civil courts.
 
 ### How long does dakhil kharij take?
-In Bihar the rules allow 18 days without objections and 60 working days with objections. In UP, a July 2025 order sets 45 days for undisputed and 90 days for disputed cases.
+In Bihar the rules allow up to 35 working days without objections and 75 working days with objections. In UP, a July 2025 order sets 45 days for undisputed and 90 days for disputed cases.
 
 ### What is the difference between mutation and registration?
 Registration records the transfer deed with the sub-registrar and is what transfers title. Mutation then updates the revenue or municipal records so that tax and land records show the new owner.
