@@ -1477,7 +1477,20 @@
     8
   ],
   "skippedOwner": [],
-  "heldDrafts": [],
+  "heldDrafts": [
+    {
+      "dir": "daily/drafts/land-records",
+      "slug": "land-records-online",
+      "source": "niche #66",
+      "note": "Owner asked on 22 Dec 2026 to re-gate in the 23 Dec run. Failed two gates on 22 Dec; all fixes applied. On publish: move order 66 from skippedNiche to usedNiche."
+    },
+    {
+      "dir": "daily/drafts/snapdragon-vs-mediatek",
+      "slug": "snapdragon-vs-mediatek",
+      "source": "niche #64",
+      "note": "Owner asked on 22 Dec 2026 to re-gate in the 23 Dec run. Failed two gates on 22 Dec; all fixes applied. On publish: move order 64 from skippedNiche to usedNiche."
+    }
+  ],
   "ownerArticlesHeld": [
     {
       "date": "2026-11-25",

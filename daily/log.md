@@ -1575,3 +1575,4 @@ Day total before this run: 0. **2 published** (day total 2). Four drafts were wr
 Image prompts:
 - Volume of a Cylinder: Formula, Litres Conversion, Hollow Pipes and Reverse Sums: create image for this article topic without any text
 - How Is the Union Budget Made and Passed? Documents, Stages and What the Numbers Mean: create image for this article topic without any text
+- After the run, the owner asked for both held drafts (land records, Snapdragon vs MediaTek) to be re-gated tomorrow. They are now in `state.heldDrafts`, so the 23 Dec run starts with a fresh gate for each. Facts that may have moved again, such as the Bhu-Aadhaar count and phone prices, should be checked once more.
