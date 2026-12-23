@@ -1057,6 +1057,20 @@
       "title": "How Is the Union Budget Made and Passed? Documents, Stages and What the Numbers Mean",
       "source": "civics #29",
       "cover": true
+    },
+    {
+      "date": "2026-12-23",
+      "slug": "how-rbi-controls-money-crr-slr-omo",
+      "title": "How Does RBI Control Money in the Economy? CRR, SLR and Open Market Operations Explained",
+      "source": "civics #30",
+      "cover": false
+    },
+    {
+      "date": "2026-12-23",
+      "slug": "stamp-duty-on-gift-deed",
+      "title": "Gift Deed for Property in India: Stamp Duty for Family Members by State, Tax and How to Register",
+      "source": "niche #67",
+      "cover": false
     }
   ],
   "skippedPlan": [
@@ -1277,7 +1291,10 @@
       "reason": "Heart Rate (normal-heart-rate) failed the gate twice on 11 Dec (gate 1: irregular-pulse tip credited to Healthdirect instead of BHF, red-flag list credited only to NHS palpitations guidance, FAQ typo; gate 2: \"before you get out of bed\" credited to the AHA, NHS family-history point misquoted). All fixes applied in daily/drafts/heart-rate/; worth re-gating."
     }
   ],
-  "pendingImages": [],
+  "pendingImages": [
+    "how-rbi-controls-money-crr-slr-omo",
+    "stamp-duty-on-gift-deed"
+  ],
   "preparedImages": {
     "how to stop procrastinating": {
       "id": "c0f544_54c5cc8fb1e545f9a4c89f8d7a5da9f0~mv2.jpg",
@@ -1303,7 +1320,8 @@
     20,
     21,
     28,
-    29
+    29,
+    30
   ],
   "skippedCivics": [
     {
@@ -1407,7 +1425,8 @@
     60,
     61,
     62,
-    65
+    65,
+    67
   ],
   "skippedNiche": [
     {
@@ -1460,11 +1479,11 @@
     },
     {
       "order": 66,
-      "reason": "Land records draft failed the gate twice on 22 Dec (gate 1: Bhu-Aadhaar figure out of date, 36 crore Nov 2025 vs 40.58 crore Aug 2026; gate 2: newer DoLR Year-End Review 2026 figure of 41.21 crore parcels in 31 states/UTs as of 2 Dec 2026, auto-mutation now 27 states/UTs, Telangana Aadhaar-login wording, unsupported Punjab clause). All fixes applied in daily/drafts/land-records/; dropped per the gate rule, owner may ask for it to be re-gated."
+      "reason": "Land records draft failed the gate twice on 22 Dec (gate 1: Bhu-Aadhaar figure out of date, 36 crore Nov 2025 vs 40.58 crore Aug 2026; gate 2: newer DoLR Year-End Review 2026 figure of 41.21 crore parcels in 31 states/UTs as of 2 Dec 2026, auto-mutation now 27 states/UTs, Telangana Aadhaar-login wording, unsupported Punjab clause). All fixes applied in daily/drafts/land-records/; dropped per the gate rule, owner may ask for it to be re-gated. Re-gated 23 Dec at the owner's request, failed twice again (gate 1: Bihar signed copies online-only since 1 Jan 2026, Punjab Easy Jamabandi signed copy missing; gate 2: Telangana portal says ROR-1B is viewed with Aadhaar authentication). All fixes applied; not published."
     },
     {
       "order": 64,
-      "reason": "Snapdragon vs MediaTek draft failed the gate twice on 22 Dec (gate 1: misleading opening price sentence, Poco M8x price/coupon wording, table prices not sourced in text; gate 2: MediaTek calls the Dimensity 7000 series upper mid-range, not upper mainstream). All fixes applied in daily/drafts/snapdragon-vs-mediatek/; dropped per the gate rule, owner may ask for it to be re-gated."
+      "reason": "Snapdragon vs MediaTek draft failed the gate twice on 22 Dec (gate 1: misleading opening price sentence, Poco M8x price/coupon wording, table prices not sourced in text; gate 2: MediaTek calls the Dimensity 7000 series upper mid-range, not upper mainstream). All fixes applied in daily/drafts/snapdragon-vs-mediatek/; dropped per the gate rule, owner may ask for it to be re-gated. Re-gated 23 Dec at the owner's request, failed twice again (gate 1: checklist told buyers to ignore the Snapdragon 's', 7s Gen 4 in the wrong table row; gate 2: Dimensity 's' and 'M' chips such as 9500s and 9600M are lower chips, not small tweaks). All fixes applied; not published."
     }
   ],
   "usedOwner": [
@@ -1477,20 +1496,7 @@
     8
   ],
   "skippedOwner": [],
-  "heldDrafts": [
-    {
-      "dir": "daily/drafts/land-records",
-      "slug": "land-records-online",
-      "source": "niche #66",
-      "note": "Owner asked on 22 Dec 2026 to re-gate in the 23 Dec run. Failed two gates on 22 Dec; all fixes applied. On publish: move order 66 from skippedNiche to usedNiche."
-    },
-    {
-      "dir": "daily/drafts/snapdragon-vs-mediatek",
-      "slug": "snapdragon-vs-mediatek",
-      "source": "niche #64",
-      "note": "Owner asked on 22 Dec 2026 to re-gate in the 23 Dec run. Failed two gates on 22 Dec; all fixes applied. On publish: move order 64 from skippedNiche to usedNiche."
-    }
-  ],
+  "heldDrafts": [],
   "ownerArticlesHeld": [
     {
       "date": "2026-11-25",

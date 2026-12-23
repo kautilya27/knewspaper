@@ -21,7 +21,7 @@ MediaTek uses a four-digit number. The first digit is the class and the rest sho
 - **7000 series (7300e, 7450, 7500):** what MediaTek calls upper mid-range. In practice these chips usually compete with Snapdragon's 6 and 7s series.
 - **6000 series (6360, 6500):** mainstream, the budget tier.
 
-The letters and words after the number are where people get confused. MediaTek describes the 7300e as efficiency-focused. Words like Ultra, Turbo and Ultimate often mark a version made for one phone brand. Notebookcheck describes the Dimensity 7400-Ultra as "the special version for Xiaomi" and says that compared with the 7300X, only the clock speed is slightly higher. Treat these suffixes as small tweaks, not a new class.
+The letters and words after the number are where people get confused. MediaTek describes the 7300e as efficiency-focused. Words like Ultra, Turbo and Ultimate often mark a version made for one phone brand. Notebookcheck describes the Dimensity 7400-Ultra as "the special version for Xiaomi" and says that compared with the 7300X, only the clock speed is slightly higher. Treat brand words like these as small tweaks, not a new class. A letter can mean more: the Dimensity 9500s is a step below the 9500, with older CPU cores and a slower GPU, and the 9600M is a lower-cost version of the 9600 Pro.
 
 A new number doesn't always mean new insides. MediaTek's own product page lists the 2026 Dimensity 6500 as a 6nm chip with Arm Cortex-A76 and A55 cores, an older design. The rival Snapdragon 4 Gen 5 is a 4nm chip, according to Beebom.
 
@@ -32,8 +32,8 @@ Prices below are Indian launch prices as reported by GSMArena, Digit, FoneArena 
 | Class | Snapdragon (current names) | Dimensity (current names) | Examples launched in India in 2026 |
 |---|---|---|---|
 | Entry / budget | 4 Gen 4, 4 Gen 5 | 6360, 6500 | Redmi Note 17 (4 Gen 4, from ₹27,999); Poco M8x 5G (4 Gen 5, from ₹20,999; ₹18,999 with a launch coupon) |
-| Mid-range | 6s Gen 4, 6 Gen 5 | 7300e, 7450, 7500 | Redmi Note 17 Pro (6s Gen 4, from ₹36,999); iQOO Z11 (7500 Turbo, from ₹34,999); Redmi Note 17 Pro Max (6 Gen 5, from ₹49,999) |
-| Upper mid / premium | 7s Gen 4, 7 Gen 4, 8 Gen 5 | 8500, 8550 | Poco X8 Pro (8500-Ultra, from ₹32,999) |
+| Mid-range | 6s Gen 4, 6 Gen 5, 7s Gen 4 | 7300e, 7450, 7500 | Redmi Note 17 Pro (6s Gen 4, from ₹36,999); iQOO Z11 (7500 Turbo, from ₹34,999); Redmi Note 17 Pro Max (6 Gen 5, from ₹49,999) |
+| Upper mid / premium | 7 Gen 4, 8 Gen 5 | 8500, 8550 | Poco X8 Pro (8500-Ultra, from ₹32,999) |
 | Flagship | 8 Elite Gen 6, 8 Elite Extreme Gen 6 | 9500, 9600 Pro | OPPO Find X10 Pro Max (9600 Pro) |
 
 Look at the last column. A Dimensity 8000-series phone (Poco X8 Pro) launched for less than a Snapdragon 6-series one (Redmi Note 17 Pro Max), and a Snapdragon 4-series phone launched near ₹28,000.
@@ -68,13 +68,13 @@ Newer chips bring newer radios. Qualcomm says the Snapdragon 6 Gen 5 adds Wi-Fi 
 
 Both chipmakers now offer phone makers long support. Qualcomm says phones on the Snapdragon 8 Elite and on new 8 and 7-series chips can get up to eight years of Android and security updates, but that this "is up to the OEM". [MediaTek offers the same](https://www.mediatek.com/tek-talk-blogs/mediatek-extends-software-support-for-dimensity-powered-android-devices) up to eight years for the Dimensity 9400, 8400 and future flagship and premium chips.
 
-In practice the phone maker decides. According to GSMArena, the Redmi Note 17, with an entry-level Snapdragon 4 Gen 4, promises four Android upgrades and six years of security updates. The iQOO Z11, with a mid-range Dimensity 7500 Turbo, promises three upgrades and five years of patches, according to FoneArena. Read the update promise on the phone's own page. Don't assume it from the chip.
+In practice the phone maker decides. According to Digit, the Redmi Note 17, with an entry-level Snapdragon 4 Gen 4, promises four years of Android updates and six years of security updates. The iQOO Z11, with a mid-range Dimensity 7500 Turbo, promises three upgrades and five years of patches, according to FoneArena. Read the update promise on the phone's own page. Don't assume it from the chip.
 
 ## A five-point check before you buy
 
 1. **Read the class first:** the series number on Snapdragon (4, 6, 7, 8), the first digit on Dimensity (6, 7, 8, 9).
 2. **Then the generation:** compare Gen numbers, or the digits after the first, only within the same class.
-3. **Ignore suffix hype:** s, e, Ultra and Turbo are small steps, not new tiers.
+3. **Read the suffix correctly:** on Snapdragon, an "s" means a lower chip than the one without it, so don't pay 7 Gen 4 money for a 7s Gen 4. On Dimensity, brand words like Ultra and Turbo are usually small tweaks, but an "s" or "M" (9500s, 9600M) marks a lower chip than the main one.
 4. **Check the update promise and battery size** on the phone maker's official page.
 5. **Look for long-session reviews** if you game, since heat depends on the phone more than the chip.
 

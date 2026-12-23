@@ -1576,3 +1576,22 @@ Image prompts:
 - Volume of a Cylinder: Formula, Litres Conversion, Hollow Pipes and Reverse Sums: create image for this article topic without any text
 - How Is the Union Budget Made and Passed? Documents, Stages and What the Numbers Mean: create image for this article topic without any text
 - After the run, the owner asked for both held drafts (land records, Snapdragon vs MediaTek) to be re-gated tomorrow. They are now in `state.heldDrafts`, so the 23 Dec run starts with a fresh gate for each. Facts that may have moved again, such as the Bhu-Aadhaar count and phone prices, should be checked once more.
+
+### 2026-12-23 (scheduled run, 10:00 IST task; started 10:02 IST; Wednesday)
+Day total before this run: 0. **2 published** (day total 2). Two new drafts and two held drafts were gated by fresh independent agents. The only open owner topic (GEO, #5) is held from 13 Dec and was not re-gated.
+- Civics #30: [How Does RBI Control Money in the Economy? CRR, SLR and Open Market Operations Explained](https://www.knewspaper.in/post/how-rbi-controls-money-crr-slr-omo) (finance). Gate 1: PASS incl. civics check 7 (CRR 3%, SLR 18%, repo 6.00%, SDF 5.75%, MSF 6.25% checked on rbi.org.in; 22 Dec net injection ₹3,52,410 crore; worked example recomputed). One clumsy phrase reworded. No cover.
+- Niche #67: [Gift Deed for Property in India: Stamp Duty for Family Members by State, Tax and How to Register](https://www.knewspaper.in/post/stamp-duty-on-gift-deed) (real-estate). Gate 1: PASS. Added two of the reviewer's optional points (Mumbai 1% metro cess in the table; Madras 2022 ruling was a Full Bench). No cover.
+- Held drafts re-gated because the owner asked on 22 Dec ("Re-gate them tomorrow"; checked in that session's transcript). Both failed twice again and were removed from `heldDrafts`, with all fixes applied in their folders:
+  - Land records: gate 1, Bihar and Punjab signed-copy cells out of date or incomplete; gate 2, Telangana cell (portal says ROR-1B is viewed using Aadhaar authentication).
+  - Snapdragon vs MediaTek: gate 1, checklist said to ignore the Snapdragon "s", and 7s Gen 4 was in the wrong table row; gate 2, the same advice was wrong for Dimensity 9500s and 9600M.
+- Recheck of the 22 Dec articles: volume-of-a-cylinder OK. how-union-budget-is-made cited the repealed Provisional Collection of Taxes Act, 1931; corrected live to the 2023 Act, and "tax changes" narrowed to "customs and excise duty changes".
+- Step 5b: how-to-cover-rbi-grade-a-syllabus-in-less-time ("monetary policy tools") and why-cant-we-print-more-money ("The RBI ran a smaller bond-buying programme") → how-rbi-controls-money-crr-slr-omo; property-mutation ("gift deed") → stamp-duty-on-gift-deed.
+- Covers: none. The Chrome on the owner's computer was connected at the start but had disconnected by the time the first article passed; the other connected Chrome was not used. Both slugs are in `pendingImages`. The create script again returned `cover: true` with no cover sent.
+- Rebuild: deploy.js verbatim, edits.json []: published true first time, 335 pages, 380 files, mb 14.22, 2 old pages dropped out of the newest 300 (is-it-better-to-live-in-a-pg-or-a-flat-in-bangalore, is-it-good-to-buy-a-flat-in-bangalore), redirects 4 changed / 4 ok. Read-back: both new pages, prerendered.js, sitemap and redirects confirmed; both addresses return 200.
+- Unsure points (gift deed): Maharashtra's ₹500 Bill (passed by the Assembly on 9 Dec) not confirmed as in force; Karnataka, West Bengal and Delhi rates checked through search extracts or secondary sources, not by opening the official pages; the Chennai and Hyderabad examples assume a daughter counts as "family". RBI: rates and the liquidity figure are dated 22-23 Dec and will age.
+- `civics.csv` has no unused rows left: add 6 before the next civics article.
+- Schedule: at 10:03 today the owner asked in the task's other session to "remove knewspaper schedule from tomorrow"; that session disabled the task. Today's run was finished as it was already under way.
+
+Image prompts:
+- How Does RBI Control Money in the Economy? CRR, SLR and Open Market Operations Explained: create image for this article topic without any text
+- Gift Deed for Property in India: Stamp Duty for Family Members by State, Tax and How to Register: create image for this article topic without any text

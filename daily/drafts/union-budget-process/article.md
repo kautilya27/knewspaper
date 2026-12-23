@@ -53,7 +53,7 @@ The guillotine is contested. Critics say it means most ministries' spending neve
 ### 4. The Appropriation Bill and the Finance Bill
 The Appropriation Bill turns the voted demands, plus the charged spending, into law. The Finance Bill carries the tax changes. Both are money bills, so under Article 109 the Rajya Sabha can only suggest changes within 14 days, and the Lok Sabha is free to reject them.
 
-In 2026 the Lok Sabha passed the Finance Bill on 25 March with 32 government amendments, according to news reports. The Rajya Sabha returned both bills on 27 March, according to the Ministry of Parliamentary Affairs. There is a tax deadline too: under the Provisional Collection of Taxes Act, 1931, tax changes declared effective immediately lapse at the end of the 75th day after the Bill's introduction unless it has been enacted by then. (How an ordinary law passes is explained in [how a bill becomes law in India](https://www.knewspaper.in/post/how-a-bill-becomes-law-in-india).)
+In 2026 the Lok Sabha passed the Finance Bill on 25 March with 32 government amendments, according to news reports. The Rajya Sabha returned both bills on 27 March, according to the Ministry of Parliamentary Affairs. There is a tax deadline too: under the Provisional Collection of Taxes Act, 2023, customs and excise duty changes declared effective immediately lapse at the end of the 75th day after the Bill's introduction unless it has been enacted by then. (How an ordinary law passes is explained in [how a bill becomes law in India](https://www.knewspaper.in/post/how-a-bill-becomes-law-in-india).)
 
 ## How to read the main numbers (2026-27 Budget Estimates)
 

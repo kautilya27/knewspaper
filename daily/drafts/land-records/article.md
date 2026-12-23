@@ -1,6 +1,6 @@
 **Quick answer:** Every state keeps its own land records on its own revenue department portal. The record has a different name in each state: 7/12 in Maharashtra and Gujarat, Khatauni in Uttar Pradesh, Jamabandi in Punjab, Haryana and Rajasthan, RTC or Pahani in Karnataka, Patta and Chitta in Tamil Nadu, ROR-1B in Telangana and Andhra Pradesh. Choose your district, taluka or tehsil and village, then search by survey number, khata number or owner name.
 
-Looking a record up is usually free. That free page is an information copy, though. A bank, court or registrar will want a digitally signed copy (sold online in some states) or a certified copy from the tehsil. And no record of rights proves you own the land on its own. That limit is covered further down.
+Looking a record up is usually free. That free page is an information copy, though. A bank, court or registrar will want a digitally signed copy (available online in some states) or a certified copy, usually from the tehsil. And no record of rights proves you own the land on its own. That limit is covered further down.
 
 ## The record names, state by state
 
@@ -15,12 +15,12 @@ This table only lists portals and copy facilities we could check on the portal i
 | Karnataka | RTC (Pahani) | landrecords.karnataka.gov.in | Yes. A paid i-RTC (the portal shows ₹15), which you can check with its reference number |
 | Uttar Pradesh | Khatauni, khasra | upbhulekh.gov.in | Free view online. For an official copy, apply at the tehsil, or use the paid certified-copy option where your district offers it |
 | Rajasthan | Jamabandi (nakal) | apnakhata.rajasthan.gov.in | The nakal is free but is not a certified copy. Get the certified copy at a designated kiosk |
-| Punjab | Jamabandi (fard) | jamabandi.punjab.gov.in | You can view it by owner, khewat, khasra or khatauni number. Fard requests are tracked on the portal |
+| Punjab | Jamabandi (fard) | jamabandi.punjab.gov.in (free view); easyjamabandi.punjab.gov.in (signed copy) | Yes. The Easy Jamabandi service, launched in 2025, issues a digitally signed copy with a QR code online or on WhatsApp, according to The Tribune. Reports differ on whether there is a fee |
 | Haryana | Jamabandi (nakal) | jamabandi.nic.in | Yes. The portal offers verifiable copies of the nakal |
-| Telangana | ROR-1B, pattadar passbook | bhubharati.telangana.gov.in | Free ROR-1B view online. Aadhaar OTP login is needed to file applications such as corrections and appeals, which are filed and tracked online. |
+| Telangana | ROR-1B, pattadar passbook | bhubharati.telangana.gov.in | The portal says citizens view the ROR-1B using Aadhaar authentication, and new applications such as corrections and appeals also need Aadhaar OTP login. Its home page doesn't mention a certified copy, so ask at the tahsildar's office |
 | Andhra Pradesh | Adangal, ROR-1B | meebhoomi.ap.gov.in | Information copy only. Get a signed copy at a village or ward secretariat or a MeeSeva centre |
 | Tamil Nadu | Patta, Chitta, A-Register | eservices.tn.gov.in | A web-issued patta carries a reference number that you can verify on the same portal |
-| Bihar | Jamabandi register, khatian | biharbhumi.bihar.gov.in | The state revenue glossary says digitally signed khatian copies are available |
+| Bihar | Jamabandi register, khatian | biharbhumi.bihar.gov.in; bhuabhilekh.bihar.gov.in for certified copies | Yes. Since 1 January 2026 certified copies of revenue records are issued only online, as digitally signed copies, according to Lokmat Times |
 | Odisha | RoR (khatian) | bhulekh.ori.nic.in | Free RoR view. A certified copy needs a separate application |
 
 The free page on most of these portals says outright that it is not for official use. Maharashtra's Bhulekh page says the data shown is not for legal purposes. Rajasthan's Apna Khata says its copies can't be used as certified copies in any court or office.
@@ -31,7 +31,7 @@ The free page on most of these portals says outright that it is not for official
 2. Choose the district, then the tehsil, taluka, mandal or circle, then the village.
 3. Search by survey, gat, khasra or plot number, by khata or khewat number, or by owner name. Searching by name gives the most wrong hits, because spellings vary.
 4. Check the area, the holders' names and the remarks column for loans, court cases or government restrictions.
-5. If a bank or office needs the record, pay for the signed copy where the state sells one, or apply at the tehsil or a common service centre.
+5. If a bank or office needs the record, get the signed copy where the state issues one online, or apply at the tehsil or a common service centre.
 
 ### Digitally signed and certified copies
 
@@ -71,7 +71,7 @@ The Digital India Land Records Modernization Programme (DILRMP), run by the Unio
 | Registration offices linked with revenue offices | 88.6% |
 | Modern record rooms set up | 72.5% |
 
-The same report says 17 states had auto-triggered mutation as of January 2026 (27 states and UTs by December 2026, according to the Department of Land Resources' Year-End Review 2026), where registering a deed starts the mutation by itself. The committee wants it in every state, with SMS alerts to landowners whenever a transaction or mutation is filed.
+In 27 states and UTs, registering a deed now starts the mutation by itself, according to the Department of Land Resources' Year-End Review 2026. The committee report had counted 17 states in January 2026. The committee wants this "auto-triggered" mutation in every state, with SMS alerts to landowners whenever a transaction or mutation is filed.
 
 The ULPIN, or Bhu-Aadhaar, is a 14-digit alphanumeric number given to each land parcel and based on its geo-coordinates. Over 41.21 crore land parcels in 31 states and UTs had a Bhu-Aadhaar as of 2 December 2026, according to the Department of Land Resources' Year-End Review 2026. The Centre launched the operational guidelines for DILRMP 3.0, a fully centrally funded scheme, on 10 September 2026. It runs from 2026 to 2031 with an outlay of ₹565.50 crore and aims to give every parcel a Bhu-Aadhaar and to link maps, registration and revenue court cases.
 
@@ -85,7 +85,7 @@ Yes, most state portals allow it, including Punjab, Haryana and Uttar Pradesh. N
 
 ### Is the free online 7/12 or khatauni valid for a bank loan?
 
-Usually not. Banks and courts want a digitally signed copy where the state sells one, as Maharashtra, Gujarat and Karnataka do, or a certified copy from the tehsil.
+Usually not. Banks and courts want a digitally signed copy where the state issues one, as Maharashtra, Gujarat, Punjab and Bihar do, or a certified copy from the tehsil. Ask the bank which one it accepts.
 
 ### Does my name on the 7/12 or Jamabandi mean I own the land?
 
